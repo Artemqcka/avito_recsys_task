@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "files": 287,
+  "excluded_data_credentials_env_cache": true,
+  "csv_sha256": {
+    "answer.csv": "cb60bfbcf187ca0e794eb3eaada0c82c4896a9f53a9ac712ca61fe512a9ea58e",
+    "answer_extra.csv": "4e8ed8e3d2e8a39bd756c2cca5adbc2d3400fb29b84baa3ebbec5a6859c9598d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "elapsed_seconds": 858.7421519,
+  "model_dir": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_models\\d96a9435ee7d5d3a",
+  "folds": [
+    "dev_early",
+    "dev_late"
+  ],
+  "holdout_opened": false,
+  "submission_generated": false,
+  "fixed_blend_complete": true,
+  "selected_experiment": "E05_CatBoostRanker",
+  "notebook_executed": true,
+  "tests_success": true,
+  "integrity_pass": true,
+  "reports_generated": true,
+  "completed_at": "2026-12-13T19:10:29.600543+03:00"
+}

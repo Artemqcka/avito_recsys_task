@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "queries": 504740,
+    "distinct_queries": 504740
+  },
+  "experiment": {
+    "experiment_id": "E04_frozen_observed_sensitivity",
+    "model_config": {
+      "original_model_key": "8042815abff0e598efdcb9c2d476ce433487144abd49ef5b0218cf070e17b2ec",
+      "mode": "frozen current-trained model; matched queries; observed eligibility and labels; not historical refit"
+    },
+    "seed": 2027,
+    "notes": "Different label/candidate universe. Scores are not directly comparable as model gains. No refit or overfetch beyond original current top-100.",
+    "fold": "dev_early",
+    "policy": "observed",
+    "cutoff_us": -259201000000,
+    "cache_key": "c5929ecafab2fc63cefc70fa89b4bc4ec234aff9732fccc2ea5129769ab2644d",
+    "code_sha256": "2fe4310f45121e355c28dc0f884ee7b69d3021c3253044c88ac6482e66c08061",
+    "context_path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_sensitivity\\c5929ecafab2fc63\\dev_early\\observed\\model\\context.json",
+    "build_cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+    "data_fingerprint": {
+      "history": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\history.parquet",
+        "bytes": 1742818267,
+        "sha256": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249"
+      },
+      "catalog": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\catalog.parquet",
+        "bytes": 128118728,
+        "sha256": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec"
+      },
+      "requests": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests.parquet",
+        "bytes": 632141,
+        "sha256": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36"
+      },
+      "requests_extra": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests_extra.parquet",
+        "bytes": 10694144,
+        "sha256": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+      }
+    },
+    "protocol_version": "avito-validation-v1",
+    "inputs": {
+      "candidates": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_sensitivity\\c5929ecafab2fc63\\candidates.parquet",
+        "sha256": "40058b03d56313369206d90506a1259316d1bfb22a1dd5a2e9c2c9725b0b0a09",
+        "missing_requests": 0,
+        "limit": 100
+      },
+      "final": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_sensitivity\\c5929ecafab2fc63\\final.parquet",
+        "sha256": "1be8a956364b5c97098735fe24ec68575653fd39822b02c375de901f82cde395",
+        "missing_requests": 0,
+        "limit": 10
+      }
+    },
+    "summary": {
+      "queries": 504740,
+      "positive_queries": 6409,
+      "empty_queries": 498331,
+      "ndcg10_positive_macro": 0.17144303351132348,
+      "ndcg10_all_zero_macro": 0.002176919605686239,
+      "recall10_positive_macro": 0.24021150017697834,
+      "recall10_all_zero_macro": 0.0030501159104375604,
+      "recall100_positive_macro": 0.37765888654792584,
+      "recall100_all_zero_macro": 0.0047953714860832445,
+      "hitrate10_positive_macro": 0.2895927601809955,
+      "hitrate10_all_zero_macro": 0.003677140706106114,
+      "hitrate100_positive_macro": 0.4464034950850367,
+      "hitrate100_all_zero_macro": 0.005668264849229306,
+      "candidate_oracle_ndcg10_positive_macro": 0.39340504117214775,
+      "candidate_oracle_ndcg10_all_zero_macro": 0.004995310276325028,
+      "mean_candidates": 99.39997820660142,
+      "mean_final": 9.999807821848872,
+      "short_candidate_lists": 143687,
+      "short_final_lists": 19,
+      "insufficient_pool10": 12,
+      "final_model_shortfall": 12,
+      "candidate_model_shortfall": 143680,
+      "positive_queries_with_any_candidate_target": 2861
+    },
+    "sources": null,
+    "diagnostic_missing": false,
+    "objective": "ndcg10_positive_macro (provisional, not official leaderboard equivalence)",
+    "ranking_role": "final",
+    "elapsed_seconds": 45.53057930000068,
+    "process_peak_ram_bytes": 2251943936,
+    "gpu_process_memory": "2140, [N/A]\n14032, [N/A]\n14876, [N/A]\n15288, [N/A]\n13416, [N/A]\n17648, [N/A]\n17624, [N/A]\n2224, [N/A]\n22928, [N/A]\n21956, [N/A]\n24928, [N/A]\n18852, [N/A]\n18156, [N/A]\n13628, [N/A]\n16724, [N/A]\n17796, [N/A]\n24808, [N/A]\n13960, [N/A]\n21268, [N/A]\n11160, [N/A]\n31272, [N/A]\n32984, [N/A]"
+  },
+  "limitation": "frozen current-trained model; matched queries; observed eligibility and labels; not historical refit"
+}

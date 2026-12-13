@@ -1,0 +1,2 @@
+-r requirements-eda.txt
+catboost==1.2.10

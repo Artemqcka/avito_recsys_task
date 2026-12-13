@@ -1,0 +1,15 @@
+{
+  "python": "3.13.12",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpus": 28,
+  "physical_cpus": 20,
+  "ram_total_bytes": 16942735360,
+  "ram_available_at_initial_probe_bytes": 3194986496,
+  "gpu_initial_probe": "NVIDIA GeForce RTX 5060 Ti 16311 MiB; 8858 MiB free",
+  "gpu_used_by_baseline": false,
+  "source_memory_limit": "1500MB",
+  "source_threads": 2,
+  "evaluator_memory_limit": "2GB",
+  "evaluator_threads": 4,
+  "disk_free_now": 101337661440
+}

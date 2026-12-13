@@ -1,0 +1,48 @@
+{
+  "model": "E04_E05",
+  "model_dir": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\models\\fallback",
+  "development_metrics": [
+    {
+      "fold": "dev_early",
+      "ndcg10_positive_macro": 0.1534680895194686,
+      "ndcg10_all_zero_macro": 0.0023378692798573407,
+      "recall10_positive_macro": 0.211306921948002,
+      "queries": 504740,
+      "positive_queries": 7689,
+      "eligibility": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_dev_predictions\\dev_early\\validated.parquet",
+        "sha256": "e78317cd00c94f0a37c355cb33dac912f31708b8cf41912dda5634dfbf1a196d",
+        "missing_requests": 0,
+        "limit": 10
+      },
+      "scope": "Exact metrics on every positive query using complete label-blind candidate groups; all original zero-label queries in all-zero denominator. No approximation/sample.",
+      "feature_artifact": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_ranker_features\\e2286991caa152f5",
+      "predictions": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_dev_predictions\\dev_early",
+      "seconds": 2.39737310000055
+    },
+    {
+      "fold": "dev_late",
+      "ndcg10_positive_macro": 0.1527865222051737,
+      "ndcg10_all_zero_macro": 0.002311822582290276,
+      "recall10_positive_macro": 0.2065420427509749,
+      "queries": 557859,
+      "positive_queries": 8441,
+      "eligibility": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_dev_predictions\\dev_late\\validated.parquet",
+        "sha256": "f6776cee29f3841686cd7bd866e578862c7ad0b66a1a0d585c78630b5246d9aa",
+        "missing_requests": 0,
+        "limit": 10
+      },
+      "scope": "Exact metrics on every positive query using complete label-blind candidate groups; all original zero-label queries in all-zero denominator. No approximation/sample.",
+      "feature_artifact": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_ranker_features\\8029da6d0a666ed7",
+      "predictions": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_dev_predictions\\dev_late",
+      "seconds": 2.4887116000027163
+    }
+  ],
+  "used_holdout_for_selection": false,
+  "frozen_before_holdout": true,
+  "selection_rule": "Must improve actual positive-query NDCG on both dev folds and pass eligibility/provenance checks",
+  "expanded_ranker_control": "Not trained: submission contingency priority; retrieval-only same-budget control preserved from Task05",
+  "quality_only_selection": "hybrid77",
+  "final_delivery_reason": "Hybrid full official inference could not meet hard deadline: first three feature blocks required 17.755,17.718,15.304 seconds each, with most blocks still remaining. User prioritized README with five minutes left. Validated fallback retained."
+}

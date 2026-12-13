@@ -1,0 +1,97 @@
+{
+  "final_model": "E04_E05_fallback",
+  "planned_model": "hybrid77",
+  "selection_used_only_development": true,
+  "holdout_opened": false,
+  "holdout_evaluation": "Skipped to protect valid submissions and deadline. No tuning on holdout.",
+  "completed_at_moscow": "2026-12-13T23:46:42.944711+03:00",
+  "submission_files": {
+    "answer.csv": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer.csv",
+      "rows": 31038,
+      "bytes": 4153225,
+      "sha256": "cb60bfbcf187ca0e794eb3eaada0c82c4896a9f53a9ac712ca61fe512a9ea58e"
+    },
+    "answer_extra.csv": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer_extra.csv",
+      "rows": 539098,
+      "bytes": 72127097,
+      "sha256": "4e8ed8e3d2e8a39bd756c2cca5adbc2d3400fb29b84baa3ebbec5a6859c9598d"
+    }
+  },
+  "actual_ndcg_comparison": [
+    {
+      "fold": "dev_early",
+      "hybrid_ndcg10": 0.1534680895194686,
+      "E05_ndcg10": 0.15294635837965334,
+      "delta": 0.0005217311398152125,
+      "paired_user_bootstrap95": [
+        -0.0006951313673386988,
+        0.0017004190260951461
+      ],
+      "bootstrap_replicates": 500
+    },
+    {
+      "fold": "dev_late",
+      "hybrid_ndcg10": 0.1527865222051737,
+      "E05_ndcg10": 0.1519630658342409,
+      "delta": 0.0008234563709327847,
+      "paired_user_bootstrap95": [
+        -6.0382696150973305e-05,
+        0.0018573523750205986
+      ],
+      "bootstrap_replicates": 500
+    }
+  ],
+  "csv_audit": {
+    "success": true,
+    "files": [
+      {
+        "file": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer.csv",
+        "rows": 31038,
+        "bytes": 4153225,
+        "sha256": "cb60bfbcf187ca0e794eb3eaada0c82c4896a9f53a9ac712ca61fe512a9ea58e",
+        "strict_eligibility": {
+          "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\audit_csv.parquet",
+          "sha256": "334c7562f8c7dfb09c0cb859651731a1f803086d052c4ef64a7bf1cd1f5c9feb",
+          "missing_requests": 0,
+          "limit": 10
+        },
+        "undersized_lists": 1,
+        "avoidable_shortfalls": 0,
+        "unique_requests": true,
+        "valid_header_utf8": true
+      },
+      {
+        "file": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer_extra.csv",
+        "rows": 539098,
+        "bytes": 72127097,
+        "sha256": "4e8ed8e3d2e8a39bd756c2cca5adbc2d3400fb29b84baa3ebbec5a6859c9598d",
+        "strict_eligibility": {
+          "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\audit_csv_extra.parquet",
+          "sha256": "f8385f61c97f2a9a3dc08d1ac01c298afcc17cbc446c5229f6ce76a5acb46928",
+          "missing_requests": 0,
+          "limit": 10
+        },
+        "undersized_lists": 13,
+        "avoidable_shortfalls": 0,
+        "unique_requests": true,
+        "valid_header_utf8": true
+      }
+    ],
+    "seconds": 16.599388299997372,
+    "external_publication": false
+  },
+  "compute_budget_decision": {
+    "final_model": "E04_E05_fallback",
+    "reason": "Hybrid full official inference could not meet hard deadline: first three feature blocks required 17.755,17.718,15.304 seconds each, with most blocks still remaining. User prioritized README with five minutes left. Validated fallback retained.",
+    "hybrid_processes_stopped": [
+      {
+        "pid": 14060,
+        "script": "generate_final_hybrid.py"
+      }
+    ],
+    "holdout_opened": false,
+    "existing_artifacts_preserved": true
+  }
+}

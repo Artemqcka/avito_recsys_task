@@ -1,0 +1,2 @@
+hours,expected_hours,min_hour_events,max_hour_events,min_day_events,max_day_events,first_day_events,last_day_events
+672,672,33112,267503,3224683,3988782,3342255,3902582

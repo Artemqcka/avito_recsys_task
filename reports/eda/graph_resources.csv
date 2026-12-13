@@ -1,0 +1,2 @@
+user_nodes,observed_item_nodes,catalog_item_nodes,edges,estimated_csr_bytes,estimated_64d_embedding_bytes,estimated_bidirectional_csr_bytes
+2235923,10349822,18702097,70413135,572248776,3221950720,1176953144

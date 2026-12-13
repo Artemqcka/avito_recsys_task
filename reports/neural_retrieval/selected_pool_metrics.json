@@ -1,0 +1,56 @@
+[
+  {
+    "fold": "dev_early",
+    "queries": 504740,
+    "positive_queries": 7689,
+    "target_pairs": 12738,
+    "recall300_positive_macro": 0.3712400584501837,
+    "oracle300_positive_macro": 0.3874205783857241,
+    "recall300_all_zero_macro": 0.005655317211680197,
+    "oracle300_all_zero_macro": 0.005901804547307193,
+    "new_target_pairs": 817,
+    "base_target_losses": 0,
+    "no_retrieved_target_positive_queries": 4300,
+    "paired_user_bootstrap_delta_vs_base100": {
+      "delta": 0.06229784958325729,
+      "interval95": [
+        0.05788889030065766,
+        0.0676294883643511
+      ],
+      "replicates": 500
+    },
+    "quotas": [
+      100,
+      50,
+      150
+    ],
+    "pool_size": "<=300 after deduplication; no invalid padding or target injection"
+  },
+  {
+    "fold": "dev_late",
+    "queries": 557859,
+    "positive_queries": 8441,
+    "target_pairs": 13925,
+    "recall300_positive_macro": 0.365093295907201,
+    "oracle300_positive_macro": 0.38111992075352324,
+    "recall300_all_zero_macro": 0.005524249874525075,
+    "oracle300_all_zero_macro": 0.005766749754114372,
+    "new_target_pairs": 948,
+    "base_target_losses": 0,
+    "no_retrieved_target_positive_queries": 4777,
+    "paired_user_bootstrap_delta_vs_base100": {
+      "delta": 0.0682139325004395,
+      "interval95": [
+        0.06372584629741829,
+        0.07377404524960571
+      ],
+      "replicates": 500
+    },
+    "quotas": [
+      100,
+      50,
+      150
+    ],
+    "pool_size": "<=300 after deduplication; no invalid padding or target injection"
+  }
+]

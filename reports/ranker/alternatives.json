@@ -1,0 +1,149 @@
+{
+  "plan": {
+    "experiment": "E05B_fixed_rank_blend",
+    "model_rank_weight": 0.5,
+    "history_rank_weight": 0.5,
+    "missing_history_rank": 101,
+    "seed": 2027,
+    "notes": "One fixed diagnostic alternative, declared after first E05 fold and before any blend evaluation. No weight search. Keep exact E04 membership."
+  },
+  "results": [
+    {
+      "fold": "dev_early",
+      "experiment": "E05B_fixed_rank_blend",
+      "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_alternatives\\ccafe18a58d5481d\\dev_early",
+      "metrics": {
+        "queries": 504740,
+        "positive_queries": 7689,
+        "empty_queries": 497051,
+        "ndcg10_positive_macro": 0.14921077264653804,
+        "ndcg10_all_zero_macro": 0.0022730150788113305,
+        "recall10_positive_macro": 0.20503504105094786,
+        "recall10_all_zero_macro": 0.0031234188505779967,
+        "recall100_positive_macro": 0.3089422088669264,
+        "recall100_all_zero_macro": 0.004706297586832423,
+        "hitrate10_positive_macro": 0.2513981011835089,
+        "hitrate10_all_zero_macro": 0.003829694496176249,
+        "hitrate100_positive_macro": 0.37365066978800887,
+        "hitrate100_all_zero_macro": 0.005692039465863613,
+        "candidate_oracle_ndcg10_positive_macro": 0.3236036295514824,
+        "candidate_oracle_ndcg10_all_zero_macro": 0.004929643593971844,
+        "mean_candidates": 99.9544418908745,
+        "mean_final": 9.99988905178904,
+        "short_candidate_lists": 685,
+        "short_final_lists": 10,
+        "insufficient_pool10": 10,
+        "final_model_shortfall": 0,
+        "candidate_model_shortfall": 0,
+        "positive_queries_with_any_candidate_target": 2873
+      },
+      "scoring_seconds": 61.07680909999908,
+      "evaluation_seconds": 30.59709440000006,
+      "process_peak_ram_bytes": 2239717376,
+      "membership_rows": 50451005
+    },
+    {
+      "fold": "dev_late",
+      "experiment": "E05B_fixed_rank_blend",
+      "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_alternatives\\ccafe18a58d5481d\\dev_late",
+      "metrics": {
+        "queries": 557859,
+        "positive_queries": 8441,
+        "empty_queries": 549418,
+        "ndcg10_positive_macro": 0.14701956899092528,
+        "ndcg10_all_zero_macro": 0.0022245624465185654,
+        "recall10_positive_macro": 0.19647579097371623,
+        "recall10_all_zero_macro": 0.002972887685972869,
+        "recall100_positive_macro": 0.2968793634067615,
+        "recall100_all_zero_macro": 0.004492100524534828,
+        "hitrate10_positive_macro": 0.2390712000947755,
+        "hitrate10_all_zero_macro": 0.003617401529777238,
+        "hitrate100_positive_macro": 0.3570666982585002,
+        "hitrate100_all_zero_macro": 0.005402798915138054,
+        "candidate_oracle_ndcg10_positive_macro": 0.31057284467234714,
+        "candidate_oracle_ndcg10_all_zero_macro": 0.0046992974602530066,
+        "mean_candidates": 99.95275687942652,
+        "mean_final": 9.99988348310236,
+        "short_candidate_lists": 738,
+        "short_final_lists": 10,
+        "insufficient_pool10": 10,
+        "final_model_shortfall": 0,
+        "candidate_model_shortfall": 0,
+        "positive_queries_with_any_candidate_target": 3014
+      },
+      "scoring_seconds": 76.52865839999868,
+      "evaluation_seconds": 38.251270900000236,
+      "process_peak_ram_bytes": 2280271872,
+      "membership_rows": 55759545
+    }
+  ],
+  "paired_bootstrap": {
+    "dev_early/E05": {
+      "query_macro_delta": -0.003735585733115331,
+      "user_clusters": 6423,
+      "positive_queries": 7689,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        -0.0050887944979291135,
+        -0.0023219025413302053
+      ],
+      "seed": 2027
+    },
+    "dev_early/E02_history": {
+      "query_macro_delta": 0.005584130724767989,
+      "user_clusters": 6423,
+      "positive_queries": 7689,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        0.004600329729426352,
+        0.006784282598473664
+      ],
+      "seed": 2027
+    },
+    "dev_early/E04_hybrid": {
+      "query_macro_delta": 0.006952750757593283,
+      "user_clusters": 6423,
+      "positive_queries": 7689,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        0.005314962138743838,
+        0.008652704711589566
+      ],
+      "seed": 2027
+    },
+    "dev_late/E05": {
+      "query_macro_delta": -0.004943496843315664,
+      "user_clusters": 6894,
+      "positive_queries": 8441,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        -0.006348898330617921,
+        -0.003582300174504846
+      ],
+      "seed": 2027
+    },
+    "dev_late/E02_history": {
+      "query_macro_delta": 0.004929511038016931,
+      "user_clusters": 6894,
+      "positive_queries": 8441,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        0.0037643065319636743,
+        0.0060709063330870875
+      ],
+      "seed": 2027
+    },
+    "dev_late/E04_hybrid": {
+      "query_macro_delta": 0.006001485423483014,
+      "user_clusters": 6894,
+      "positive_queries": 8441,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        0.0041802258249569145,
+        0.007825734132296517
+      ],
+      "seed": 2027
+    }
+  },
+  "replace_E05": false
+}

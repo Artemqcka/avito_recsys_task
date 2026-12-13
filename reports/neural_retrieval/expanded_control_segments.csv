@@ -1,0 +1,5 @@
+fold,source,segment,queries,recall300
+dev_early,expanded E04 control,all targets unseen,5520,0.1936559170499388
+dev_early,expanded E04 control,any previously seen target,2169,0.8359215906871124
+dev_late,expanded E04 control,all targets unseen,6155,0.18652689653836496
+dev_late,expanded E04 control,any previously seen target,2286,0.8331123151886849

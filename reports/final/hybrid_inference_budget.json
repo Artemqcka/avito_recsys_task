@@ -1,0 +1,12 @@
+{
+  "final_model": "E04_E05_fallback",
+  "reason": "Hybrid full official inference could not meet hard deadline: first three feature blocks required 17.755,17.718,15.304 seconds each, with most blocks still remaining. User prioritized README with five minutes left. Validated fallback retained.",
+  "hybrid_processes_stopped": [
+    {
+      "pid": 14060,
+      "script": "generate_final_hybrid.py"
+    }
+  ],
+  "holdout_opened": false,
+  "existing_artifacts_preserved": true
+}

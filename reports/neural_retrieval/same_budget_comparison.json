@@ -1,0 +1,26 @@
+[
+  {
+    "fold": "dev_early",
+    "neural_pool_minus_expanded_control_recall300": -0.003593416945317507,
+    "user_cluster_interval95": [
+      -0.009568473597976936,
+      0.003293104090117257
+    ],
+    "bootstrap_replicates": 500,
+    "new_pairs_vs_base100": 817,
+    "unique_new_item_ids_vs_base100": 782,
+    "pool_size_warning": "Neural fixed quotas deduplicate to <=300; control fills about300. This comparison alone does not establish neural superiority."
+  },
+  {
+    "fold": "dev_late",
+    "neural_pool_minus_expanded_control_recall300": 0.003457494377172521,
+    "user_cluster_interval95": [
+      -0.002017469174579737,
+      0.009322612748226607
+    ],
+    "bootstrap_replicates": 500,
+    "new_pairs_vs_base100": 948,
+    "unique_new_item_ids_vs_base100": 899,
+    "pool_size_warning": "Neural fixed quotas deduplicate to <=300; control fills about300. This comparison alone does not establish neural superiority."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\d46f9c10f629252d\\checkpoint",
+  "internal_validation_only": true,
+  "results": [
+    {
+      "observed_only": false,
+      "validation_recall100": 0.02513020833333333,
+      "predicted_globally_cold_fraction": 0.7935704514363885,
+      "queries": 512,
+      "seconds": 2.072081700000126
+    },
+    {
+      "observed_only": true,
+      "validation_recall100": 0.10941220238095238,
+      "predicted_globally_cold_fraction": 0.0,
+      "queries": 512,
+      "seconds": 3.462574000001041
+    }
+  ]
+}

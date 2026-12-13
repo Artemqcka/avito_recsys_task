@@ -1,0 +1,228 @@
+[
+  {
+    "queries": 31038,
+    "users": 11397,
+    "user_events": [
+      152.0,
+      927.0,
+      3976.0
+    ],
+    "user_items": [
+      105.0,
+      611.0,
+      2483.0
+    ],
+    "anchor_support": [
+      15.0,
+      186.0,
+      1850.630000000001
+    ],
+    "anchor_age_seconds": [
+      9693.0,
+      19023.3,
+      21336.890000000003
+    ],
+    "eligible_pool": [
+      15661.0,
+      134767.0,
+      562097.0
+    ],
+    "pool_shortfalls": 1,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      21.0
+    ],
+    "population": "test_main",
+    "requests": 31038,
+    "unknown_anchor": 0,
+    "null_metadata": 0
+  },
+  {
+    "queries": 539098,
+    "users": 198659,
+    "user_events": [
+      148.0,
+      971.0,
+      3596.060000000056
+    ],
+    "user_items": [
+      102.0,
+      627.0,
+      2108.0
+    ],
+    "anchor_support": [
+      15.0,
+      186.0,
+      1928.0
+    ],
+    "anchor_age_seconds": [
+      9705.0,
+      19085.0,
+      21337.0
+    ],
+    "eligible_pool": [
+      15771.0,
+      134767.0,
+      562097.0
+    ],
+    "pool_shortfalls": 13,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      20.0
+    ],
+    "population": "test_extra",
+    "requests": 539098,
+    "unknown_anchor": 0,
+    "null_metadata": 0
+  },
+  {
+    "queries": 504740,
+    "users": 190485,
+    "user_events": [
+      128.0,
+      859.0,
+      3244.0
+    ],
+    "user_items": [
+      89.0,
+      562.0,
+      1950.0
+    ],
+    "anchor_support": [
+      15.0,
+      206.0,
+      2264.0
+    ],
+    "anchor_age_seconds": [
+      9769.0,
+      19032.0,
+      21345.0
+    ],
+    "eligible_pool": [
+      15771.0,
+      134767.0,
+      562097.0
+    ],
+    "pool_shortfalls": 10,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      19.0
+    ],
+    "population": "dev_early",
+    "catalog_policy": "current"
+  },
+  {
+    "queries": 548792,
+    "users": 199323,
+    "user_events": [
+      130.0,
+      871.0,
+      3276.0
+    ],
+    "user_items": [
+      90.0,
+      569.0,
+      1960.0
+    ],
+    "anchor_support": [
+      15.0,
+      185.0,
+      2148.0
+    ],
+    "anchor_age_seconds": [
+      9804.0,
+      19045.0,
+      21345.0
+    ],
+    "eligible_pool": [
+      9795.0,
+      110024.0,
+      231700.0
+    ],
+    "pool_shortfalls": 12,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      20.0
+    ],
+    "population": "dev_early",
+    "catalog_policy": "observed"
+  },
+  {
+    "queries": 557859,
+    "users": 207125,
+    "user_events": [
+      131.0,
+      890.0,
+      3212.0
+    ],
+    "user_items": [
+      91.0,
+      586.0,
+      1964.0
+    ],
+    "anchor_support": [
+      16.0,
+      209.0,
+      2632.0
+    ],
+    "anchor_age_seconds": [
+      9624.0,
+      19005.0,
+      21332.0
+    ],
+    "eligible_pool": [
+      15788.0,
+      134767.0,
+      562097.0
+    ],
+    "pool_shortfalls": 10,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      20.0
+    ],
+    "population": "dev_late",
+    "catalog_policy": "current"
+  },
+  {
+    "queries": 591198,
+    "users": 213726,
+    "user_events": [
+      133.0,
+      900.0,
+      3247.0
+    ],
+    "user_items": [
+      92.0,
+      590.0,
+      1974.0
+    ],
+    "anchor_support": [
+      15.0,
+      194.0,
+      2461.0
+    ],
+    "anchor_age_seconds": [
+      9655.0,
+      19020.0,
+      21332.0
+    ],
+    "eligible_pool": [
+      10002.0,
+      112309.0,
+      236953.0
+    ],
+    "pool_shortfalls": 12,
+    "queries_per_user": [
+      1.0,
+      6.0,
+      20.0
+    ],
+    "population": "dev_late",
+    "catalog_policy": "observed"
+  }
+]

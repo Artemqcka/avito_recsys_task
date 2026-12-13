@@ -1,0 +1,8 @@
+{
+  "experiment": "E05B_fixed_rank_blend",
+  "model_rank_weight": 0.5,
+  "history_rank_weight": 0.5,
+  "missing_history_rank": 101,
+  "seed": 2027,
+  "notes": "One fixed diagnostic alternative, declared after first E05 fold and before any blend evaluation. No weight search. Keep exact E04 membership."
+}

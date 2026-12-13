@@ -1,0 +1,47 @@
+{
+  "version": "avito-validation-v1",
+  "official": {
+    "relevance": "binary eligible first-message item in (T,T+24h]",
+    "hard_filters": [
+      "same microcat",
+      "same region",
+      "exclude anchor",
+      "exclude prior messaged items"
+    ],
+    "previous_views_allowed": true,
+    "location_is_hard_filter": false,
+    "main_metric": "NDCG@10",
+    "retrieval_metric": "Recall@100"
+  },
+  "provisional": {
+    "cutoff": "H=max(history), T=H-{3,2,1} days; official numeric cutoff unknown",
+    "feature_interval": "all supplied events <= T, including after anchor",
+    "query_interval": "(T-6h,T]",
+    "queries": "latest_view_per_event_user_microcat_region",
+    "ties": "time DESC, signed item_id ASC, location_id ASC NULLS LAST",
+    "nulls": "exclude unknown microcat or region; never equate NULL grouping keys",
+    "anchor_resolution": "reject absent/unknown/mismatched catalog microcat or region; allow location changes",
+    "empty_labels": "positive_query_macro_provisional; also zero_filled_all_query_macro",
+    "list_length": "allow short lists; never pad; PDF says 10, archive README up to 10",
+    "active": "not observed; current snapshot or latest pre-cutoff observed universe are proxies",
+    "current_snapshot_bias": "membership and metadata are future relative to historical T",
+    "observed_catalog": "latest pre-T event; ties by time,event_type,microcat,region,location DESC NULLS LAST",
+    "duplicates": "preserve raw events; distinct user-item message exclusions and distinct labels",
+    "label_metadata": "selected candidate catalog metadata; future event attributes are diagnostics only",
+    "primary_cohort": "all eligible pseudoqueries, never conditioned on labels or real request users",
+    "holdout": "locked; explicit allow_holdout required to build/load/evaluate"
+  },
+  "segments": {
+    "anchor_support": "<=5,6-20,>20 distinct pre-cutoff users",
+    "user_activity": "<20,20-99,>=100 pre-cutoff events",
+    "anchor_age": "<=1h,1-3h,3-6h",
+    "pool_size": "<=100,101-10000,>10000",
+    "microcat_frequency": "<=100000,100001-1000000,>1000000 catalog items",
+    "region_frequency": "<=10000,10001-100000,>100000 catalog items",
+    "label_count": "0,1,2-5,6+; evaluation diagnostic only"
+  },
+  "archive_extras": {
+    "answer_extra_csv": true,
+    "stepik_max_bytes": "5 MB"
+  }
+}

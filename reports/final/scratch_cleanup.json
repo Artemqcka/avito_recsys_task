@@ -1,0 +1,13 @@
+{
+  "removed_new_official_scratch": [
+    {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\features\\events",
+      "bytes": 1655099767
+    },
+    {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\natives\\reference",
+      "bytes": 464233304
+    }
+  ],
+  "preexisting_artifacts_removed": false
+}

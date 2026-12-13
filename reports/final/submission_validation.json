@@ -1,0 +1,24 @@
+{
+  "model": "E04_E05_fallback",
+  "files": {
+    "answer.csv": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer.csv",
+      "rows": 31038,
+      "bytes": 4153225,
+      "sha256": "cb60bfbcf187ca0e794eb3eaada0c82c4896a9f53a9ac712ca61fe512a9ea58e"
+    },
+    "answer_extra.csv": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer_extra.csv",
+      "rows": 539098,
+      "bytes": 72127097,
+      "sha256": "4e8ed8e3d2e8a39bd756c2cca5adbc2d3400fb29b84baa3ebbec5a6859c9598d"
+    }
+  },
+  "eligibility_validation": {
+    "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\E04_E05_fallback_validated_long.parquet",
+    "sha256": "3e80be00971483b599c5e1858f5d19c75182b31665410e503fd05b226e1ad601",
+    "missing_requests": 0,
+    "limit": 10
+  },
+  "model_shortfall_queries": 0
+}

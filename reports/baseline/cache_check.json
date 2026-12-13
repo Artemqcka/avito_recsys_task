@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\Artem\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/run_baseline.py"
+  ],
+  "wall_seconds": 5.956462400001328,
+  "returncode": 0,
+  "same_metrics_keys_and_candidate_mtimes": true,
+  "stdout": "{\"fold\": \"dev_early\", \"experiment\": \"E01_reference\", \"ndcg10\": 0.01374755988084299, \"recall100\": 0.10207487109212546}\n{\"fold\": \"dev_early\", \"experiment\": \"E01_target\", \"ndcg10\": 0.018860792464774827, \"recall100\": 0.12272438583953127}\n{\"fold\": \"dev_early\", \"experiment\": \"E02_history\", \"ndcg10\": 0.14362664192177002, \"recall100\": 0.2996674551596373}\n{\"fold\": \"dev_early\", \"experiment\": \"E03_directional\", \"ndcg10\": 0.02169090305720988, \"recall100\": 0.1371106273133998}\n{\"fold\": \"dev_early\", \"experiment\": \"E04_hybrid\", \"ndcg10\": 0.1422580218889447, \"recall100\": 0.30894220886692636}\n{\"fold\": \"dev_late\", \"experiment\": \"E01_reference\", \"ndcg10\": 0.010646468370210537, \"recall100\": 0.09383529995550964}\n{\"fold\": \"dev_late\", \"experiment\": \"E01_target\", \"ndcg10\": 0.01591138294202667, \"recall100\": 0.11968219622294356}\n{\"fold\": \"dev_late\", \"experiment\": \"E02_history\", \"ndcg10\": 0.1420900579529083, \"recall100\": 0.28771784718623516}\n{\"fold\": \"dev_late\", \"experiment\": \"E03_directional\", \"ndcg10\": 0.022897774285655016, \"recall100\": 0.1316573775500524}\n{\"fold\": \"dev_late\", \"experiment\": \"E04_hybrid\", \"ndcg10\": 0.14101808356744225, \"recall100\": 0.2968793634067615}\n",
+  "stderr": ""
+}

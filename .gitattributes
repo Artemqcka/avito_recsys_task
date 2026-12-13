@@ -1,0 +1,5 @@
+* text=auto
+# Keep recorded source SHA256 values stable across platforms/checkouts.
+*.py -text
+answer_extra.csv filter=lfs diff=lfs merge=lfs -text
+*.cbm binary

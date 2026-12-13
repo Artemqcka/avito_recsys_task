@@ -1,0 +1,42 @@
+[
+  {
+    "key": "caa2a6752631bf15e348d6d9adbf60e4005e44b6e676c7fbad3fa0673b842bbb",
+    "experiment": "E07_multi_anchor",
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\3ef1fe7127860ffd\\train_d7\\current\\model\\context.json",
+    "fold": "train_d7",
+    "cutoff_us": -604801000000,
+    "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_retrieval\\E07\\train_d7\\caa2a6752631bf15\\parts\\*.parquet",
+    "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_retrieval\\E07\\train_d7\\caa2a6752631bf15",
+    "label_free": true,
+    "statistics": {
+      "seeds": 1182674,
+      "seeds_with_index": 286300,
+      "queries": 426413,
+      "queries_with_edges": 184686
+    },
+    "seconds": 23.502235399999336,
+    "formula": "sum normalized seed weights * edge score / sum(edge scores for that seed); anchor forced among <=5 seeds",
+    "support_sum_is_not_independent_user_count": true,
+    "existing_anchor_restricted_index": true
+  },
+  {
+    "key": "9fa88a9c60db4e56bc6fb1a1dd4e8c65d16bef709c9bf7a602d452b6d3a3bc72",
+    "experiment": "E07_multi_anchor",
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\4ffe8d2e55027639\\train_d5\\current\\model\\context.json",
+    "fold": "train_d5",
+    "cutoff_us": -432001000000,
+    "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_retrieval\\E07\\train_d5\\9fa88a9c60db4e56\\parts\\*.parquet",
+    "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_retrieval\\E07\\train_d5\\9fa88a9c60db4e56",
+    "label_free": true,
+    "statistics": {
+      "seeds": 1299039,
+      "seeds_with_index": 341470,
+      "queries": 464407,
+      "queries_with_edges": 216495
+    },
+    "seconds": 28.407337499997084,
+    "formula": "sum normalized seed weights * edge score / sum(edge scores for that seed); anchor forced among <=5 seeds",
+    "support_sum_is_not_independent_user_count": true,
+    "existing_anchor_restricted_index": true
+  }
+]

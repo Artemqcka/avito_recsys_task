@@ -1,0 +1,15 @@
+check,passed
+event_counts_equal_footer,True
+ui_counts_equal_footer,True
+users_equal_distribution,True
+items_equal_distribution,True
+message_pairs_le_events,True
+exact_requests_subset_extra,True
+physical_scan_rows_equal_footer,True
+graph_edges_equal_sample_ui,True
+cut1_labels_within_queries,True
+cut1_no_previous_messages,True
+cut2_labels_within_queries,True
+cut2_no_previous_messages,True
+cut3_labels_within_queries,True
+cut3_no_previous_messages,True

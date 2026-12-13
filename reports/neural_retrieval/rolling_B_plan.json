@@ -1,0 +1,15 @@
+{
+  "family": "B",
+  "plan": {
+    "train": [
+      12,
+      10,
+      8
+    ],
+    "validation": 7,
+    "earliest_use": 5
+  },
+  "earliest_use_us": -432001000000,
+  "selected_on_development_labels": false,
+  "source_checkpoint_age_at_first_use_days": 1
+}

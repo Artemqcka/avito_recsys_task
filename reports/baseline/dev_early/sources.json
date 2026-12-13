@@ -1,0 +1,166 @@
+{
+  "native_coverage": [
+    {
+      "source": "popularity",
+      "query_coverage": 0.9999980187819472,
+      "mean_native_items": 99.8880849546301,
+      "fallback_request_fraction": 0.0028133296350596345,
+      "items": 50417512,
+      "requests": 504739,
+      "fallback_requests": 1420,
+      "native_slots": 50417512.0
+    },
+    {
+      "source": "personal",
+      "query_coverage": 0.6192614019098942,
+      "mean_native_items": 7.011469271308,
+      "fallback_request_fraction": 0.9906228949558188,
+      "items": 3538969,
+      "requests": 312566,
+      "fallback_requests": 500007,
+      "native_slots": 3538969.0
+    },
+    {
+      "source": "directional",
+      "query_coverage": 0.38677735071521974,
+      "mean_native_items": 4.382656417165273,
+      "fallback_request_fraction": 0.9898957879304197,
+      "items": 2212102,
+      "requests": 195222,
+      "fallback_requests": 499640,
+      "native_slots": 2212102.0
+    }
+  ],
+  "source_metrics": [
+    {
+      "recall100_positive_macro": 0.12272438583953126,
+      "native_recall_positive_macro": 0.12272438583953126,
+      "oracle_ndcg10_positive_macro": 0.1298390940123549,
+      "target_query_hits": 1447.0,
+      "leave_one_out_lost_target_pairs": 759.0,
+      "leave_one_out_recall_loss": 0.06352628118079909,
+      "new_target_pairs_vs_popularity": 0,
+      "source": "popularity"
+    },
+    {
+      "recall100_positive_macro": 0.22663188655557126,
+      "native_recall_positive_macro": 0.22663188655557126,
+      "oracle_ndcg10_positive_macro": 0.23793450306963684,
+      "target_query_hits": 2519.0,
+      "leave_one_out_lost_target_pairs": 1954.0,
+      "leave_one_out_recall_loss": 0.1753022374997971,
+      "new_target_pairs_vs_popularity": 2019,
+      "source": "personal"
+    },
+    {
+      "recall100_positive_macro": 0.03913902250525233,
+      "native_recall_positive_macro": 0.03913902250525233,
+      "oracle_ndcg10_positive_macro": 0.04233647932771166,
+      "target_query_hits": 529.0,
+      "leave_one_out_lost_target_pairs": 193.0,
+      "leave_one_out_recall_loss": 0.012618161213786745,
+      "new_target_pairs_vs_popularity": 258,
+      "source": "directional"
+    }
+  ],
+  "overlap": [
+    {
+      "sources": 1,
+      "target_query_pairs": 2906
+    },
+    {
+      "sources": 2,
+      "target_query_pairs": 670
+    },
+    {
+      "sources": 3,
+      "target_query_pairs": 83
+    }
+  ],
+  "candidate_membership_after_top100": [
+    {
+      "source": "directional",
+      "candidates": 1629457
+    },
+    {
+      "source": "directional+personal",
+      "candidates": 16351
+    },
+    {
+      "source": "directional+personal+popularity",
+      "candidates": 21045
+    },
+    {
+      "source": "directional+popularity",
+      "candidates": 502409
+    },
+    {
+      "source": "personal",
+      "candidates": 3087710
+    },
+    {
+      "source": "personal+popularity",
+      "candidates": 401312
+    },
+    {
+      "source": "popularity",
+      "candidates": 44792721
+    }
+  ],
+  "union": {
+    "target_query_pairs": 3659.0,
+    "unbounded_union_target_fraction_positive_macro": 0.31633478283967986,
+    "unbounded_union_oracle_ndcg10_positive_macro": 0.3313362404260765
+  },
+  "caps": {
+    "uncapped_needed_anchor_ui": 9635791.0,
+    "retained_needed_anchor_ui": 9633380.0,
+    "groups": 5919277,
+    "capped_groups": 140,
+    "uncapped_message_ui": 946982.0,
+    "retained_message_ui": 943114.0,
+    "capped_message_groups": 146
+  },
+  "truncation": {
+    "union_target_pairs": 3659,
+    "retained_top100": 3542,
+    "retained_top10": 2053
+  },
+  "missed_targets": {
+    "target_query_pairs": 12738,
+    "seen_by_buyer": 2565,
+    "unseen_by_buyer": 10173,
+    "cold_global": 3335,
+    "target_le5_view_users": 5982,
+    "retained_directed_edge": 584,
+    "no_retained_directed_edge": 12154,
+    "lost_in_fusion": 117,
+    "lost_in_ranking": 1489,
+    "missed_previously_seen": 47
+  },
+  "paired_user_bootstrap": {
+    "E04_minus_E01_target": {
+      "query_macro_delta": 0.12339722942416996,
+      "user_clusters": 6423,
+      "positive_queries": 7689,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        0.11648538163934258,
+        0.1302374944590699
+      ],
+      "seed": 2027
+    },
+    "E04_minus_E02_history": {
+      "query_macro_delta": -0.0013686200328252942,
+      "user_clusters": 6423,
+      "positive_queries": 7689,
+      "bootstrap_replicates": 500,
+      "interval95": [
+        -0.0030622059456504778,
+        0.0003588158156643105
+      ],
+      "seed": 2027
+    }
+  },
+  "graph_limitations": "Latest anchor view and first historical message; capped histories and top-L; no edge is not proof of no relationship"
+}

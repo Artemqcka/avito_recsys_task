@@ -1,0 +1,35 @@
+{
+  "fold": "official",
+  "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\model\\context.json",
+  "cutoff_us": -1000000,
+  "statistics": {
+    "key": "4a7c72eec930dcc916b8d4f270bcd96a5835df9a46273e7395ac53567260e9cb",
+    "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_statistics\\4a7c72eec930dcc9",
+    "cutoff_us": -1000000,
+    "history_max_us": -1000000,
+    "label_free": true,
+    "event_counts_are_raw_not_distinct_users": true,
+    "features": [
+      "log_views_8",
+      "log_favorites_6",
+      "log_messages_6",
+      "log_observed_age_days_4",
+      "log_last_age_hours_4",
+      "observed"
+    ],
+    "fixed_normalization": true,
+    "seconds": 70.75178990000131
+  },
+  "sequence": {
+    "key": "7743678264e5e4b2b7f07f004eeed2a8ce2f5c485972c7b7d57eb2d5ee33801e",
+    "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sequences\\7743678264e5e4b2",
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\model\\context.json",
+    "cutoff_us": -1000000,
+    "queries": 539098,
+    "length": 50,
+    "label_free": true,
+    "scope": "full-query-cohort",
+    "sequence_policy": "last 50 exact-deduplicated events in event context; chronological ties deterministic; anchor retained explicitly",
+    "seconds": 117.75023069999588
+  }
+}

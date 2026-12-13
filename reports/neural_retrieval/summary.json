@@ -1,0 +1,829 @@
+{
+  "selection": {
+    "selected_neural_checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\e915e7f0850855c5\\checkpoint",
+    "selected_neural_encoder": "causal",
+    "selected_family": "A_frozen",
+    "rejected_rolling_C_reason": "Later teacher reduced development union300 coverage on both folds; retain fixed early teacher.",
+    "task06_teachers": {
+      "train_d7": "A",
+      "train_d5": "A",
+      "dev_early": "A",
+      "dev_late": "A"
+    },
+    "pool_quotas": {
+      "E04": 100,
+      "E07": 50,
+      "neural": 150
+    },
+    "candidate_budget_upper_bound": 300,
+    "not_actual_new_ranker_ndcg": true,
+    "architecture_selection_used_development_comparisons": true
+  },
+  "same_budget_comparison": [
+    {
+      "fold": "dev_early",
+      "neural_pool_minus_expanded_control_recall300": -0.003593416945317507,
+      "user_cluster_interval95": [
+        -0.009568473597976936,
+        0.003293104090117257
+      ],
+      "bootstrap_replicates": 500,
+      "new_pairs_vs_base100": 817,
+      "unique_new_item_ids_vs_base100": 782,
+      "pool_size_warning": "Neural fixed quotas deduplicate to <=300; control fills about300. This comparison alone does not establish neural superiority."
+    },
+    {
+      "fold": "dev_late",
+      "neural_pool_minus_expanded_control_recall300": 0.003457494377172521,
+      "user_cluster_interval95": [
+        -0.002017469174579737,
+        0.009322612748226607
+      ],
+      "bootstrap_replicates": 500,
+      "new_pairs_vs_base100": 948,
+      "unique_new_item_ids_vs_base100": 899,
+      "pool_size_warning": "Neural fixed quotas deduplicate to <=300; control fills about300. This comparison alone does not establish neural superiority."
+    }
+  ],
+  "selected_pool": [
+    {
+      "fold": "dev_early",
+      "queries": 504740,
+      "positive_queries": 7689,
+      "target_pairs": 12738,
+      "recall300_positive_macro": 0.3712400584501837,
+      "oracle300_positive_macro": 0.3874205783857241,
+      "recall300_all_zero_macro": 0.005655317211680197,
+      "oracle300_all_zero_macro": 0.005901804547307193,
+      "new_target_pairs": 817,
+      "base_target_losses": 0,
+      "no_retrieved_target_positive_queries": 4300,
+      "paired_user_bootstrap_delta_vs_base100": {
+        "delta": 0.06229784958325729,
+        "interval95": [
+          0.05788889030065766,
+          0.0676294883643511
+        ],
+        "replicates": 500
+      },
+      "quotas": [
+        100,
+        50,
+        150
+      ],
+      "pool_size": "<=300 after deduplication; no invalid padding or target injection"
+    },
+    {
+      "fold": "dev_late",
+      "queries": 557859,
+      "positive_queries": 8441,
+      "target_pairs": 13925,
+      "recall300_positive_macro": 0.365093295907201,
+      "oracle300_positive_macro": 0.38111992075352324,
+      "recall300_all_zero_macro": 0.005524249874525075,
+      "oracle300_all_zero_macro": 0.005766749754114372,
+      "new_target_pairs": 948,
+      "base_target_losses": 0,
+      "no_retrieved_target_positive_queries": 4777,
+      "paired_user_bootstrap_delta_vs_base100": {
+        "delta": 0.0682139325004395,
+        "interval95": [
+          0.06372584629741829,
+          0.07377404524960571
+        ],
+        "replicates": 500
+      },
+      "quotas": [
+        100,
+        50,
+        150
+      ],
+      "pool_size": "<=300 after deduplication; no invalid padding or target injection"
+    }
+  ],
+  "benchmark": {
+    "source_key": "d0c55b18db9a5578f5b0dcc186a6bcd1b8024a5f53319daa646207f4c73d6eb8",
+    "fold": "dev_early",
+    "requests": 1000,
+    "concurrency": 1,
+    "startup_seconds": 6.502826399999321,
+    "cold_first_encoding_ms": 819.6736999998393,
+    "component_ms": {
+      "lookup_baseline_ms": {
+        "n": 1000,
+        "p50": 3.557649999493151,
+        "p95": 12.970629999290393,
+        "p99": 15.66163200077426,
+        "mean": 5.032578700054728
+      },
+      "encode_ms": {
+        "n": 1000,
+        "p50": 12.55335000132618,
+        "p95": 19.88416999884066,
+        "p99": 21.086642999543983,
+        "mean": 12.642763499956345
+      },
+      "index_lookup_load_ms": {
+        "n": 1000,
+        "p50": 0.7248000001709443,
+        "p95": 9.090980000291886,
+        "p99": 30.67469299876393,
+        "mean": 2.3855991999844264
+      },
+      "search_filter_ms": {
+        "n": 1000,
+        "p50": 1.8604999986564508,
+        "p95": 2.487710000787046,
+        "p99": 3.1993919996239124,
+        "mean": 1.6184812000174134
+      },
+      "fusion_ms": {
+        "n": 1000,
+        "p50": 0.11079999967478216,
+        "p95": 0.13591500155598624,
+        "p99": 0.22200899875315372,
+        "mean": 0.11416700000336277
+      },
+      "candidate_similarity_ms": {
+        "n": 1000,
+        "p50": 2.4830499987729127,
+        "p95": 12.074015001417136,
+        "p99": 14.537477000631043,
+        "mean": 4.727372400051536
+      },
+      "candidate_path_ms": {
+        "n": 1000,
+        "p50": 25.764449999769568,
+        "p95": 39.003540001976944,
+        "p99": 59.05641900211774,
+        "mean": 26.52096200006781
+      }
+    },
+    "warm_index_hit_candidate_path_ms": {
+      "n": 436,
+      "p50": 24.786900001345202,
+      "p95": 31.757449998622178,
+      "p99": 37.79104000022922,
+      "mean": 24.555664220298834
+    },
+    "index_cache_hit_fraction": 0.436,
+    "index_cache_budget_bytes": 1073741824,
+    "index_cache_resident_bytes": 1067437408,
+    "ann_recall": {
+      "100": 0.98325,
+      "300": 0.9882233333333332
+    },
+    "ann_same_query_cpu_exact_recall300": 0.9965625,
+    "ann_same_query_cpu_exact_audit_requests": 32,
+    "ef_search": 1024,
+    "baseline_E04_membership_overlap": 1.0,
+    "batch_single_query_vector_max_abs_error": 7.450580596923828e-08,
+    "batch_single_tolerance": 0.0001,
+    "process_ram_bytes": 3702329344,
+    "gpu_allocated_bytes": 2896028672,
+    "new_pool_ranker_included": false,
+    "missing_end_to_end_stages": [
+      "Task06 fitted ranker on changed distribution; its complete production feature provider"
+    ],
+    "cache_assumptions": "Cutoff-safe per-user/context prefix+UI store, graph and popularity pools preloaded offline; real neural encoding/search/filter/fusion/similarity per request. Index cache misses included; no predictions cache.",
+    "sample_policy": "Deterministic hash sample stratified by observed context pool size and prefix length; no labels",
+    "scope": "local in-memory component benchmark, not deployed service SLA",
+    "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\reports\\neural_retrieval\\benchmarks\\d0c55b18db9a5578\\ef1024_n1000"
+  },
+  "tests": {
+    "tests": 45,
+    "success": true,
+    "errors": 0,
+    "failures": 0,
+    "seconds": 14.340689199998451,
+    "retrieval_code_sha256": "359de2286c1a3c6d09f639d86e356d27c41d8173ed8affade9242e541ffe9b6a"
+  },
+  "artifact_audit": {
+    "success": true,
+    "checks": [
+      {
+        "check": "selected_checkpoint_dense_hash",
+        "passed": true
+      },
+      {
+        "check": "selected_checkpoint_embedding_hashes",
+        "passed": true,
+        "shards": 143
+      },
+      {
+        "check": "two_ranker_training_snapshots",
+        "passed": true
+      },
+      {
+        "check": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\3ef1fe7127860ffd\\train_d7\\current\\model\\context.json_same_frozen_teacher",
+        "passed": true
+      },
+      {
+        "check": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\3ef1fe7127860ffd\\train_d7\\current\\model\\context.json_feature_label_isolation",
+        "passed": true
+      },
+      {
+        "check": "bucket_0.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_0.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_1.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_1.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_10.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_10.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_11.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_11.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_12.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_12.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_13.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_13.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_14.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_14.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_15.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_15.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_16.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_16.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_17.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_17.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_18.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_18.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_19.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_19.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_2.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_2.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_20.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_20.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_21.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_21.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_22.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_22.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_23.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_23.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_24.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_24.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_25.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_25.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_26.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_26.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_27.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_27.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_28.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_28.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_29.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_29.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_3.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_3.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_30.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_30.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_31.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_31.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_4.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_4.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_5.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_5.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_6.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_6.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_7.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_7.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_8.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_8.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_9.parquet_numeric_schema_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "bucket_9.parquet_unique_pairs_0bc3dc3c",
+        "passed": true
+      },
+      {
+        "check": "0bc3dc3c11cd3c65241e03202da5aa560f9da2153e8f65c08ebf10d71b6b64ad_candidate_counts",
+        "passed": true,
+        "rows": 1348236,
+        "max_candidates": 297
+      },
+      {
+        "check": "0bc3dc3c11cd3c65241e03202da5aa560f9da2153e8f65c08ebf10d71b6b64ad_all_similarity_finite",
+        "passed": true
+      },
+      {
+        "check": "0bc3dc3c11cd3c65241e03202da5aa560f9da2153e8f65c08ebf10d71b6b64ad_native_all_candidate_consistency",
+        "passed": true,
+        "max_abs_error": 3.5002827644348145e-05,
+        "tolerance": 0.0001
+      },
+      {
+        "check": "0bc3dc3c11cd3c65241e03202da5aa560f9da2153e8f65c08ebf10d71b6b64ad_time_boundaries",
+        "passed": true
+      },
+      {
+        "check": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\4ffe8d2e55027639\\train_d5\\current\\model\\context.json_same_frozen_teacher",
+        "passed": true
+      },
+      {
+        "check": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\ranker_snapshots\\4ffe8d2e55027639\\train_d5\\current\\model\\context.json_feature_label_isolation",
+        "passed": true
+      },
+      {
+        "check": "bucket_0.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_0.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_1.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_1.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_10.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_10.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_11.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_11.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_12.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_12.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_13.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_13.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_14.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_14.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_15.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_15.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_16.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_16.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_17.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_17.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_18.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_18.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_19.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_19.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_2.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_2.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_20.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_20.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_21.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_21.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_22.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_22.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_23.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_23.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_24.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_24.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_25.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_25.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_26.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_26.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_27.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_27.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_28.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_28.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_29.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_29.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_3.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_3.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_30.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_30.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_31.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_31.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_4.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_4.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_5.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_5.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_6.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_6.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_7.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_7.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_8.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_8.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_9.parquet_numeric_schema_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "bucket_9.parquet_unique_pairs_c1e2b2cc",
+        "passed": true
+      },
+      {
+        "check": "c1e2b2cc3a7bb831451559dd8bc9169ecb7c3f2837b74c318b6a8011312600ae_candidate_counts",
+        "passed": true,
+        "rows": 1614142,
+        "max_candidates": 299
+      },
+      {
+        "check": "c1e2b2cc3a7bb831451559dd8bc9169ecb7c3f2837b74c318b6a8011312600ae_all_similarity_finite",
+        "passed": true
+      },
+      {
+        "check": "c1e2b2cc3a7bb831451559dd8bc9169ecb7c3f2837b74c318b6a8011312600ae_native_all_candidate_consistency",
+        "passed": true,
+        "max_abs_error": 2.980232238769531e-07,
+        "tolerance": 0.0001
+      },
+      {
+        "check": "c1e2b2cc3a7bb831451559dd8bc9169ecb7c3f2837b74c318b6a8011312600ae_time_boundaries",
+        "passed": true
+      },
+      {
+        "check": "original_validation_baseline_ranker_preserved",
+        "passed": true,
+        "files_compared": 30,
+        "mismatches": []
+      },
+      {
+        "check": "selected_teacher_benchmark",
+        "passed": true
+      },
+      {
+        "check": "online_baseline_membership",
+        "passed": true
+      },
+      {
+        "check": "ann_recall300",
+        "passed": true
+      }
+    ],
+    "training_features": [
+      {
+        "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_ranker_features\\0bc3dc3c11cd3c65",
+        "rows": 1348236,
+        "queries_with_candidates": 5593,
+        "features": 77,
+        "max_candidates": 297,
+        "max_similarity_difference": 3.5002827644348145e-05
+      },
+      {
+        "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_ranker_features\\c1e2b2cc3a7bb831",
+        "rows": 1614142,
+        "queries_with_candidates": 6714,
+        "features": 77,
+        "max_candidates": 299,
+        "max_similarity_difference": 2.980232238769531e-07
+      }
+    ],
+    "source_code_hash": "f5c256662020a5a16bcf5ea14c08fb80e479875084f6ac591c30ef0da55e5090",
+    "scope": "Saved artifacts/schema/provenance/preservation audit, plus separately executed automated tests. No new full raw-data hash or deployed-service audit."
+  },
+  "development_selection_is_not_independent_test": true,
+  "holdout_opened": false,
+  "final_submission_generated": false,
+  "generated_at_moscow": "2026-12-13T23:12:03.208580+03:00"
+}

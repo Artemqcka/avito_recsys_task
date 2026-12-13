@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-13T19:36:09+03:00",
+  "deadline_assumption": "2026-12-13T23:59:59+03:00; DESIGN_DOCUMENT end of day",
+  "research_reserve_policy": "Aim to finish by 22:20; preserve >=90 minutes for Task06, final evaluation/inference/docs and >=30min contingency; adjust from measured throughput",
+  "training_cutoffs": "H-14d,H-12d,H-10d; validation H-9d; checkpoint selection available H-8d before ranker H-7d/H-5d",
+  "initial_ram_available_gib": 6.1,
+  "initial_disk_free_gib": 85.86,
+  "torch": "2.13.0+cu130",
+  "faiss": "1.14.3",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "revised_user_deadline_assumption": "2026-12-13T23:49:00+03:00; approximately one hour from user message at22:49 Moscow",
+  "completed_at_moscow": "2026-12-13T23:12:03.215839+03:00",
+  "closure_policy": "No new research; preserve E04+E05, export frozen-A training features, stop after Task05. No holdout or final submissions."
+}

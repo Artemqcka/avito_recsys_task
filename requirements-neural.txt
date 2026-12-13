@@ -1,0 +1,5 @@
+-r requirements-ranker.txt
+numpy==2.4.2
+faiss-cpu==1.14.3
+# Install the CUDA wheel separately (see docs/neural_retrieval.md).
+torch==2.13.0

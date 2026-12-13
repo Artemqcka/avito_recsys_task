@@ -1,0 +1,8 @@
+{
+  "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\model\\context.json",
+  "cutoff_us": -1000000,
+  "fold": "official",
+  "requests": 539098,
+  "eligible_context_queries": 539098,
+  "seconds": 39.940735700001824
+}

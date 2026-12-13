@@ -1,0 +1,208 @@
+{
+  "model_dir": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\9305617032fc8f3c",
+  "checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\9305617032fc8f3c\\checkpoint",
+  "key": "9305617032fc8f3cb6c82dd0f2cd5e6e3e33928ece3c5662714e546121120304",
+  "encoder": "pooling",
+  "trace": [
+    {
+      "epoch": 1,
+      "loss": 3.4793329062285245,
+      "training_seconds": 2.182728700001462,
+      "queries_per_second": 6134.065126825441,
+      "validation": {
+        "recall100_positive_macro": 0.10079752604166667,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 69,
+        "seconds": 1.2854201000009198,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 2,
+      "loss": 2.863147492761965,
+      "training_seconds": 1.3069145000008575,
+      "queries_per_second": 10244.740570244814,
+      "validation": {
+        "recall100_positive_macro": 0.11771298363095238,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 76,
+        "seconds": 1.05448940000133,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 3,
+      "loss": 1.8617654310332403,
+      "training_seconds": 1.2895602999997209,
+      "queries_per_second": 10382.608707792026,
+      "validation": {
+        "recall100_positive_macro": 0.10941220238095238,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 74,
+        "seconds": 0.9956089000006614,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 4,
+      "loss": 1.3655457474567272,
+      "training_seconds": 1.297838899998169,
+      "queries_per_second": 10316.38056157732,
+      "validation": {
+        "recall100_positive_macro": 0.09712379092261905,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 65,
+        "seconds": 0.988757799997984,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 5,
+      "loss": 1.1832144249368597,
+      "training_seconds": 1.2785229999972216,
+      "queries_per_second": 10472.240233479644,
+      "validation": {
+        "recall100_positive_macro": 0.10575009300595238,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 69,
+        "seconds": 0.9905786000017542,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 6,
+      "loss": 1.0589237080679998,
+      "training_seconds": 1.2721378000023833,
+      "queries_per_second": 10524.803209192365,
+      "validation": {
+        "recall100_positive_macro": 0.10094866071428571,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 65,
+        "seconds": 0.9805650999987847,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 7,
+      "loss": 0.9716926349533929,
+      "training_seconds": 1.2580944000001182,
+      "queries_per_second": 10642.285666321019,
+      "validation": {
+        "recall100_positive_macro": 0.10452938988095237,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 67,
+        "seconds": 1.018059699999867,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 8,
+      "loss": 0.9031599682790262,
+      "training_seconds": 1.2475907000007282,
+      "queries_per_second": 10731.88506454255,
+      "validation": {
+        "recall100_positive_macro": 0.10876116071428572,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 70,
+        "seconds": 1.0112059999992198,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 9,
+      "loss": 0.8657979269822439,
+      "training_seconds": 1.2686510999992606,
+      "queries_per_second": 10553.72907492675,
+      "validation": {
+        "recall100_positive_macro": 0.11071428571428571,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 71,
+        "seconds": 1.0081805999980133,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 10,
+      "loss": 0.8183692495028178,
+      "training_seconds": 1.2379615000027115,
+      "queries_per_second": 10815.36057459838,
+      "validation": {
+        "recall100_positive_macro": 0.1044192135989011,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 70,
+        "seconds": 1.0087755000022298,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 11,
+      "loss": 0.7960065967506833,
+      "training_seconds": 1.2644696999996086,
+      "queries_per_second": 10588.628576868346,
+      "validation": {
+        "recall100_positive_macro": 0.10409369276556776,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 69,
+        "seconds": 0.9835611000016797,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    },
+    {
+      "epoch": 12,
+      "loss": 0.7666773244186684,
+      "training_seconds": 1.226892200000293,
+      "queries_per_second": 10912.939213401798,
+      "validation": {
+        "recall100_positive_macro": 0.10426897321428572,
+        "queries": 512,
+        "target_pairs": 737,
+        "hit_pairs": 67,
+        "seconds": 0.9894772999978159,
+        "full_context_catalog_search": true,
+        "target_injection": false
+      },
+      "auxiliary_effective_mask_fraction": null
+    }
+  ],
+  "best_validation_recall100": 0.11771298363095238,
+  "seconds": 39.31459750000067,
+  "gpu_allocated_peak_bytes": 8489832960,
+  "gpu_reserved_peak_bytes": 8610906112,
+  "process_peak_ram_bytes": 2937892864,
+  "learned_ids": 697207,
+  "weight_bytes": 2393868800,
+  "optimizer_dense_state_bytes": 4787737600
+}

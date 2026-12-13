@@ -1,0 +1,11 @@
+{
+  "reference_cutoff_us": -1000000,
+  "reference_activity": "all available test history; numeric official cutoff unknown",
+  "reference_anchor_metadata": "provided catalog; request files contain no event metadata",
+  "primary_cohort_unchanged": true,
+  "holdout_scores_inspected": false,
+  "selection": "Main vs extra differences are observed, never used to condition primary queries on future messages.",
+  "cache_file_bytes_deduplicated_hardlinks": 5957605966,
+  "unique_cache_files": 177,
+  "elapsed_seconds": 49.234214500000235
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "run": "dev_early_3",
+    "fold": "dev_early",
+    "catalog_policy": "current",
+    "max_candidates": 3,
+    "ndcg10_positive_macro": 0.0005679922375865219,
+    "recall10_positive_macro": 0.0005895868556812763,
+    "recall100_positive_macro": 0.0005895868556812763,
+    "oracle_ndcg10_positive_macro": 0.0006547968938519039,
+    "queries": 504740,
+    "evaluation_seconds": 5.453884200000175,
+    "process_peak_bytes": 1446912000,
+    "note": "Synthetic smoke only, not baseline performance"
+  },
+  {
+    "run": "dev_late_3",
+    "fold": "dev_late",
+    "catalog_policy": "current",
+    "max_candidates": 3,
+    "ndcg10_positive_macro": 0.0005098077427460637,
+    "recall10_positive_macro": 0.0008174386920980927,
+    "recall100_positive_macro": 0.0008174386920980927,
+    "oracle_ndcg10_positive_macro": 0.0009174335237974794,
+    "queries": 557859,
+    "evaluation_seconds": 5.807090199999948,
+    "process_peak_bytes": 1465249792,
+    "note": "Synthetic smoke only, not baseline performance"
+  },
+  {
+    "run": "dev_early_100",
+    "fold": "dev_early",
+    "catalog_policy": "current",
+    "max_candidates": 100,
+    "ndcg10_positive_macro": 0.0010307776014075198,
+    "recall10_positive_macro": 0.00186557997716796,
+    "recall100_positive_macro": 0.017116352328419984,
+    "oracle_ndcg10_positive_macro": 0.018610135373245174,
+    "queries": 504740,
+    "evaluation_seconds": 61.11366640000051,
+    "process_peak_bytes": 2259431424,
+    "note": "Synthetic smoke only, not baseline performance"
+  }
+]

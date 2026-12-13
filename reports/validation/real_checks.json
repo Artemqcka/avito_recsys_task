@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "fold": "dev_early",
+      "policy": "current",
+      "cutoff_us": -259201000000,
+      "bounds": [
+        -2419200000000,
+        -259201000000
+      ],
+      "model_tables": [
+        "catalog",
+        "exclusions",
+        "history",
+        "pool_counts",
+        "queries",
+        "query_features"
+      ]
+    },
+    {
+      "fold": "dev_early",
+      "policy": "observed",
+      "cutoff_us": -259201000000,
+      "bounds": [
+        -2419200000000,
+        -259201000000
+      ],
+      "model_tables": [
+        "catalog",
+        "exclusions",
+        "history",
+        "pool_counts",
+        "queries",
+        "query_features"
+      ]
+    },
+    {
+      "fold": "dev_late",
+      "policy": "current",
+      "cutoff_us": -172801000000,
+      "bounds": [
+        -2419200000000,
+        -172801000000
+      ],
+      "model_tables": [
+        "catalog",
+        "exclusions",
+        "history",
+        "pool_counts",
+        "queries",
+        "query_features"
+      ]
+    },
+    {
+      "fold": "dev_late",
+      "policy": "observed",
+      "cutoff_us": -172801000000,
+      "bounds": [
+        -2419200000000,
+        -172801000000
+      ],
+      "model_tables": [
+        "catalog",
+        "exclusions",
+        "history",
+        "pool_counts",
+        "queries",
+        "query_features"
+      ]
+    }
+  ],
+  "unique_snapshot_keys": 4,
+  "passed": true
+}

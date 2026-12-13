@@ -1,0 +1,19 @@
+{
+  "earliest_development_cutoff_us": -259201000000,
+  "snapshots": [
+    {
+      "name": "train_d7",
+      "offset_days": 7,
+      "cutoff_us": -604801000000,
+      "label_end_us": -518401000000
+    },
+    {
+      "name": "train_d5",
+      "offset_days": 5,
+      "cutoff_us": -432001000000,
+      "label_end_us": -345601000000
+    }
+  ],
+  "selection": "H-5 chronological validation; refit both snapshots at the selected iteration count",
+  "cohort": "full eligible pseudoqueries; no label filtering until after E04 candidates are frozen"
+}

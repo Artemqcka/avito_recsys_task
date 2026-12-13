@@ -1,0 +1,54 @@
+{
+  "raw_inputs": {
+    "history": {
+      "expected": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249",
+      "actual": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249"
+    },
+    "catalog": {
+      "expected": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec",
+      "actual": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec"
+    },
+    "requests": {
+      "expected": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36",
+      "actual": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36"
+    },
+    "requests_extra": {
+      "expected": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae",
+      "actual": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+    }
+  },
+  "validation_code_matches": {
+    "splits.py": true,
+    "io.py": true,
+    "eligibility.py": true,
+    "context.py": true,
+    "protocol.py": true
+  },
+  "frozen_retrieval": [
+    {
+      "fold": "dev_early",
+      "candidates_sha256": "1642df1158935676b35499f67c4579034b7ccc34376745533b622bf8a9b022aa",
+      "retrieval_code_key_matches": true,
+      "evaluator_code_matches": true,
+      "candidate_export_code_matches": true
+    },
+    {
+      "fold": "dev_late",
+      "candidates_sha256": "68488bddeadb9b7f09fb58438002d7a1da58397e4cfe174ebabafd40c88a81ff",
+      "retrieval_code_key_matches": true,
+      "evaluator_code_matches": true,
+      "candidate_export_code_matches": true
+    }
+  ],
+  "seconds": 1.5717521000005945,
+  "holdout_opened": false,
+  "environment": {
+    "python": "3.13.12",
+    "catboost": "1.2.10",
+    "numpy": "2.4.2",
+    "pandas": "2.2.3",
+    "ram_total_bytes": 16942735360,
+    "ram_available_bytes": 6661177344,
+    "disk_free_bytes": 92351844352
+  }
+}

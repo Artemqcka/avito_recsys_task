@@ -1,0 +1,6 @@
+{
+  "rows": 2048,
+  "changed_labels_and_ids_preserve_scores": true,
+  "batch_and_whole_frame_scores_identical": true,
+  "schema_version": "message-ranker-v1"
+}

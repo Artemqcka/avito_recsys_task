@@ -1,0 +1,975 @@
+{
+  "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+  "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373",
+  "report_dir": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\reports\\validation\\ebf557cadb29f373",
+  "data": {
+    "history": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\history.parquet",
+      "bytes": 1742818267,
+      "sha256": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249"
+    },
+    "catalog": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\catalog.parquet",
+      "bytes": 128118728,
+      "sha256": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec"
+    },
+    "requests": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests.parquet",
+      "bytes": 632141,
+      "sha256": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36"
+    },
+    "requests_extra": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests_extra.parquet",
+      "bytes": 10694144,
+      "sha256": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+    }
+  },
+  "code": {
+    "splits.py": "4f12d4b4c8dd41579b106dd85cd6b57499a8a1fe3aa8aa858d13ba858c0565d0",
+    "io.py": "9235e62008a1be94069220c33da16c998afabd9c5350164ade249c730120025c",
+    "eligibility.py": "f54fa980db3740d3be6f3b423b69ef36a84fb4a754557d4c9f53800459e4801f",
+    "context.py": "9b0c46b1828dcac73878ac63fda28dde2c50d12029850fd1d1cf3584f426acf1",
+    "protocol.py": "91fb003f541fc583b1c1aa4060a31788cf3be71f0465e41994fdc23ae4380669"
+  },
+  "config": {
+    "protocol_version": "avito-validation-v1",
+    "seed": 2027,
+    "history": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\history.parquet",
+    "catalog": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\catalog.parquet",
+    "requests": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests.parquet",
+    "requests_extra": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\raw\\requests_extra.parquet",
+    "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation",
+    "reports": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\reports\\validation",
+    "memory_limit": "2GB",
+    "threads": 4,
+    "max_spill": "30GB",
+    "label_window_us": 86400000000,
+    "anchor_window_us": 21600000000,
+    "folds": {
+      "dev_early": 3,
+      "dev_late": 2,
+      "holdout": 1
+    },
+    "catalog_policies": [
+      "current",
+      "observed"
+    ],
+    "query_policy": "latest_view_per_event_user_microcat_region",
+    "anchor_ties": "time DESC, signed item_id ASC, location_id ASC NULLS LAST",
+    "null_policy": "exclude unknown microcat or region; never equate NULL grouping keys",
+    "anchor_policy": "reject absent/unknown/mismatched catalog microcat or region; allow location changes",
+    "duplicates": "preserve raw events; distinct user-item message exclusions and distinct labels",
+    "empty_labels": "positive_query_macro_provisional; also zero_filled_all_query_macro",
+    "activity_segments": [
+      20,
+      100
+    ],
+    "support_segments": [
+      5,
+      20
+    ],
+    "notes": "Current catalog is a future snapshot at historical cutoffs; neither policy reconstructs active status."
+  },
+  "resources": {
+    "ram": {
+      "total": 16942735360,
+      "available": 4828778496,
+      "percent": 71.5,
+      "used": 12113956864,
+      "free": 4828778496
+    },
+    "disk": {
+      "total": 498935525376,
+      "used": 405056651264,
+      "free": 93878874112,
+      "percent": 81.2
+    },
+    "logical_cpus": 28,
+    "duckdb": "2.0.1"
+  },
+  "folds": {
+    "dev_early": {
+      "fold": "dev_early",
+      "cutoff_us": -259201000000,
+      "feature_bounds": {
+        "n": 91367622,
+        "min_us": -2419200000000,
+        "max_us": -259201000000
+      },
+      "label_bounds": {
+        "exclusive_start": -259201000000,
+        "inclusive_end": -172801000000
+      },
+      "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+      "policies": {
+        "current": {
+          "fold": "dev_early",
+          "cutoff_us": -259201000000,
+          "policy": "current",
+          "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+          "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\current\\model\\context.json",
+          "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\current\\private\\labels.parquet",
+          "statistics": {
+            "queries": 504740,
+            "users": 190485,
+            "positive_queries": 7689,
+            "target_query_pairs": 12738.0,
+            "pools_below10": 10,
+            "min_eligible_pool": 3,
+            "location_mismatch": 806,
+            "distinct_targets": 11722,
+            "label_count_distribution": [
+              {
+                "label_count": 0,
+                "queries": 497051
+              },
+              {
+                "label_count": 1,
+                "queries": 5582
+              },
+              {
+                "label_count": 2,
+                "queries": 1109
+              },
+              {
+                "label_count": 3,
+                "queries": 444
+              },
+              {
+                "label_count": 4,
+                "queries": 209
+              },
+              {
+                "label_count": 5,
+                "queries": 112
+              },
+              {
+                "label_count": 6,
+                "queries": 67
+              },
+              {
+                "label_count": 7,
+                "queries": 44
+              },
+              {
+                "label_count": 8,
+                "queries": 24
+              },
+              {
+                "label_count": 9,
+                "queries": 20
+              },
+              {
+                "label_count": 10,
+                "queries": 19
+              },
+              {
+                "label_count": 11,
+                "queries": 8
+              },
+              {
+                "label_count": 12,
+                "queries": 10
+              },
+              {
+                "label_count": 13,
+                "queries": 7
+              },
+              {
+                "label_count": 14,
+                "queries": 5
+              },
+              {
+                "label_count": 15,
+                "queries": 8
+              },
+              {
+                "label_count": 16,
+                "queries": 4
+              },
+              {
+                "label_count": 17,
+                "queries": 4
+              },
+              {
+                "label_count": 18,
+                "queries": 4
+              },
+              {
+                "label_count": 19,
+                "queries": 3
+              },
+              {
+                "label_count": 22,
+                "queries": 2
+              },
+              {
+                "label_count": 24,
+                "queries": 1
+              },
+              {
+                "label_count": 25,
+                "queries": 1
+              },
+              {
+                "label_count": 39,
+                "queries": 1
+              },
+              {
+                "label_count": 56,
+                "queries": 1
+              }
+            ],
+            "quantiles": {
+              "user_events": [
+                128.0,
+                859.0,
+                3244.0
+              ],
+              "user_items": [
+                89.0,
+                562.0,
+                1950.0
+              ],
+              "anchor_support": [
+                15.0,
+                206.0,
+                2264.0
+              ],
+              "anchor_age_seconds": [
+                9769.0,
+                19032.0,
+                21345.0
+              ],
+              "eligible_pool": [
+                15771.0,
+                134767.0,
+                562097.0
+              ]
+            },
+            "anchor_losses": [
+              {
+                "anchor_reason": "eligible",
+                "n": 504740
+              },
+              {
+                "anchor_reason": "metadata_mismatch",
+                "n": 2365
+              },
+              {
+                "anchor_reason": "outside_universe",
+                "n": 41684
+              },
+              {
+                "anchor_reason": "unknown_metadata",
+                "n": 3
+              }
+            ],
+            "null_key_view_rows_excluded": 15817,
+            "exclusions_by_priority": [
+              {
+                "eligibility_reason": "anchor",
+                "n": 1474
+              },
+              {
+                "eligibility_reason": "eligible",
+                "n": 12738
+              },
+              {
+                "eligibility_reason": "outside_universe",
+                "n": 32655
+              },
+              {
+                "eligibility_reason": "prior_message",
+                "n": 3
+              },
+              {
+                "eligibility_reason": "unknown_metadata",
+                "n": 1601
+              },
+              {
+                "eligibility_reason": "wrong_microcat",
+                "n": 46759
+              },
+              {
+                "eligibility_reason": "wrong_region",
+                "n": 124520
+              }
+            ],
+            "event_metadata_sensitivity": {
+              "accepted": 12738,
+              "event_rule_drops": 35,
+              "duplicate_future_records": 11.0
+            }
+          }
+        },
+        "observed": {
+          "fold": "dev_early",
+          "cutoff_us": -259201000000,
+          "policy": "observed",
+          "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+          "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\observed\\model\\context.json",
+          "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\observed\\private\\labels.parquet",
+          "statistics": {
+            "queries": 548792,
+            "users": 199323,
+            "positive_queries": 7269,
+            "target_query_pairs": 11703.0,
+            "pools_below10": 12,
+            "min_eligible_pool": 2,
+            "location_mismatch": 0,
+            "distinct_targets": 10871,
+            "label_count_distribution": [
+              {
+                "label_count": 0,
+                "queries": 541523
+              },
+              {
+                "label_count": 1,
+                "queries": 5340
+              },
+              {
+                "label_count": 2,
+                "queries": 1002
+              },
+              {
+                "label_count": 3,
+                "queries": 416
+              },
+              {
+                "label_count": 4,
+                "queries": 201
+              },
+              {
+                "label_count": 5,
+                "queries": 99
+              },
+              {
+                "label_count": 6,
+                "queries": 87
+              },
+              {
+                "label_count": 7,
+                "queries": 35
+              },
+              {
+                "label_count": 8,
+                "queries": 23
+              },
+              {
+                "label_count": 9,
+                "queries": 10
+              },
+              {
+                "label_count": 10,
+                "queries": 15
+              },
+              {
+                "label_count": 11,
+                "queries": 12
+              },
+              {
+                "label_count": 12,
+                "queries": 7
+              },
+              {
+                "label_count": 13,
+                "queries": 7
+              },
+              {
+                "label_count": 14,
+                "queries": 2
+              },
+              {
+                "label_count": 15,
+                "queries": 2
+              },
+              {
+                "label_count": 17,
+                "queries": 1
+              },
+              {
+                "label_count": 18,
+                "queries": 1
+              },
+              {
+                "label_count": 19,
+                "queries": 2
+              },
+              {
+                "label_count": 20,
+                "queries": 3
+              },
+              {
+                "label_count": 22,
+                "queries": 1
+              },
+              {
+                "label_count": 24,
+                "queries": 1
+              },
+              {
+                "label_count": 32,
+                "queries": 1
+              },
+              {
+                "label_count": 45,
+                "queries": 1
+              }
+            ],
+            "quantiles": {
+              "user_events": [
+                130.0,
+                871.0,
+                3276.0
+              ],
+              "user_items": [
+                90.0,
+                569.0,
+                1960.0
+              ],
+              "anchor_support": [
+                15.0,
+                185.0,
+                2148.0
+              ],
+              "anchor_age_seconds": [
+                9804.0,
+                19045.0,
+                21345.0
+              ],
+              "eligible_pool": [
+                9795.0,
+                110024.0,
+                231700.0
+              ]
+            },
+            "anchor_losses": [
+              {
+                "anchor_reason": "eligible",
+                "n": 548792
+              }
+            ],
+            "null_key_view_rows_excluded": 15817,
+            "exclusions_by_priority": [
+              {
+                "eligibility_reason": "anchor",
+                "n": 1639
+              },
+              {
+                "eligibility_reason": "eligible",
+                "n": 11703
+              },
+              {
+                "eligibility_reason": "outside_universe",
+                "n": 88954
+              },
+              {
+                "eligibility_reason": "prior_message",
+                "n": 3
+              },
+              {
+                "eligibility_reason": "unknown_metadata",
+                "n": 1814
+              },
+              {
+                "eligibility_reason": "wrong_microcat",
+                "n": 40681
+              },
+              {
+                "eligibility_reason": "wrong_region",
+                "n": 110531
+              }
+            ],
+            "event_metadata_sensitivity": {
+              "accepted": 11703,
+              "event_rule_drops": 20,
+              "duplicate_future_records": 9.0
+            }
+          }
+        }
+      },
+      "required_files": [
+        "shared/history.parquet",
+        "shared/exclusions.parquet",
+        "shared/user_stats.parquet",
+        "shared/item_stats.parquet",
+        "shared/raw_queries.parquet",
+        "current\\model\\history.parquet",
+        "current\\model\\catalog.parquet",
+        "current\\model\\queries.parquet",
+        "current\\model\\exclusions.parquet",
+        "current\\model\\query_features.parquet",
+        "current\\model\\pool_counts.parquet",
+        "current/private/labels.parquet",
+        "current/model/context.json",
+        "current/manifest.json",
+        "observed\\model\\history.parquet",
+        "observed\\model\\catalog.parquet",
+        "observed\\model\\queries.parquet",
+        "observed\\model\\exclusions.parquet",
+        "observed\\model\\query_features.parquet",
+        "observed\\model\\pool_counts.parquet",
+        "observed/private/labels.parquet",
+        "observed/model/context.json",
+        "observed/manifest.json"
+      ]
+    },
+    "dev_late": {
+      "fold": "dev_late",
+      "cutoff_us": -172801000000,
+      "feature_bounds": {
+        "n": 95356404,
+        "min_us": -2419200000000,
+        "max_us": -172801000000
+      },
+      "label_bounds": {
+        "exclusive_start": -172801000000,
+        "inclusive_end": -86401000000
+      },
+      "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+      "policies": {
+        "current": {
+          "fold": "dev_late",
+          "cutoff_us": -172801000000,
+          "policy": "current",
+          "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+          "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_late\\current\\model\\context.json",
+          "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_late\\current\\private\\labels.parquet",
+          "statistics": {
+            "queries": 557859,
+            "users": 207125,
+            "positive_queries": 8441,
+            "target_query_pairs": 13925.0,
+            "pools_below10": 10,
+            "min_eligible_pool": 3,
+            "location_mismatch": 893,
+            "distinct_targets": 12733,
+            "label_count_distribution": [
+              {
+                "label_count": 0,
+                "queries": 549418
+              },
+              {
+                "label_count": 1,
+                "queries": 6171
+              },
+              {
+                "label_count": 2,
+                "queries": 1194
+              },
+              {
+                "label_count": 3,
+                "queries": 456
+              },
+              {
+                "label_count": 4,
+                "queries": 242
+              },
+              {
+                "label_count": 5,
+                "queries": 128
+              },
+              {
+                "label_count": 6,
+                "queries": 76
+              },
+              {
+                "label_count": 7,
+                "queries": 46
+              },
+              {
+                "label_count": 8,
+                "queries": 31
+              },
+              {
+                "label_count": 9,
+                "queries": 22
+              },
+              {
+                "label_count": 10,
+                "queries": 13
+              },
+              {
+                "label_count": 11,
+                "queries": 13
+              },
+              {
+                "label_count": 12,
+                "queries": 9
+              },
+              {
+                "label_count": 13,
+                "queries": 7
+              },
+              {
+                "label_count": 14,
+                "queries": 3
+              },
+              {
+                "label_count": 15,
+                "queries": 5
+              },
+              {
+                "label_count": 16,
+                "queries": 2
+              },
+              {
+                "label_count": 17,
+                "queries": 4
+              },
+              {
+                "label_count": 18,
+                "queries": 2
+              },
+              {
+                "label_count": 19,
+                "queries": 3
+              },
+              {
+                "label_count": 20,
+                "queries": 1
+              },
+              {
+                "label_count": 21,
+                "queries": 1
+              },
+              {
+                "label_count": 22,
+                "queries": 2
+              },
+              {
+                "label_count": 23,
+                "queries": 2
+              },
+              {
+                "label_count": 24,
+                "queries": 1
+              },
+              {
+                "label_count": 28,
+                "queries": 2
+              },
+              {
+                "label_count": 31,
+                "queries": 2
+              },
+              {
+                "label_count": 32,
+                "queries": 1
+              },
+              {
+                "label_count": 35,
+                "queries": 1
+              },
+              {
+                "label_count": 44,
+                "queries": 1
+              }
+            ],
+            "quantiles": {
+              "user_events": [
+                131.0,
+                890.0,
+                3212.0
+              ],
+              "user_items": [
+                91.0,
+                586.0,
+                1964.0
+              ],
+              "anchor_support": [
+                16.0,
+                209.0,
+                2632.0
+              ],
+              "anchor_age_seconds": [
+                9624.0,
+                19005.0,
+                21332.0
+              ],
+              "eligible_pool": [
+                15788.0,
+                134767.0,
+                562097.0
+              ]
+            },
+            "anchor_losses": [
+              {
+                "anchor_reason": "eligible",
+                "n": 557859
+              },
+              {
+                "anchor_reason": "metadata_mismatch",
+                "n": 2469
+              },
+              {
+                "anchor_reason": "outside_universe",
+                "n": 30867
+              },
+              {
+                "anchor_reason": "unknown_metadata",
+                "n": 3
+              }
+            ],
+            "null_key_view_rows_excluded": 13508,
+            "exclusions_by_priority": [
+              {
+                "eligibility_reason": "anchor",
+                "n": 1535
+              },
+              {
+                "eligibility_reason": "eligible",
+                "n": 13925
+              },
+              {
+                "eligibility_reason": "outside_universe",
+                "n": 20948
+              },
+              {
+                "eligibility_reason": "prior_message",
+                "n": 6
+              },
+              {
+                "eligibility_reason": "unknown_metadata",
+                "n": 1608
+              },
+              {
+                "eligibility_reason": "wrong_microcat",
+                "n": 52386
+              },
+              {
+                "eligibility_reason": "wrong_region",
+                "n": 141326
+              }
+            ],
+            "event_metadata_sensitivity": {
+              "accepted": 13925,
+              "event_rule_drops": 33,
+              "duplicate_future_records": 8.0
+            }
+          }
+        },
+        "observed": {
+          "fold": "dev_late",
+          "cutoff_us": -172801000000,
+          "policy": "observed",
+          "cache_key": "ebf557cadb29f373bfd23efecfa0ca580da4e289c3d2a2b99e017e360a171a03",
+          "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_late\\observed\\model\\context.json",
+          "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_late\\observed\\private\\labels.parquet",
+          "statistics": {
+            "queries": 591198,
+            "users": 213726,
+            "positive_queries": 7331,
+            "target_query_pairs": 11445.0,
+            "pools_below10": 12,
+            "min_eligible_pool": 2,
+            "location_mismatch": 0,
+            "distinct_targets": 10720,
+            "label_count_distribution": [
+              {
+                "label_count": 0,
+                "queries": 583867
+              },
+              {
+                "label_count": 1,
+                "queries": 5495
+              },
+              {
+                "label_count": 2,
+                "queries": 997
+              },
+              {
+                "label_count": 3,
+                "queries": 383
+              },
+              {
+                "label_count": 4,
+                "queries": 196
+              },
+              {
+                "label_count": 5,
+                "queries": 92
+              },
+              {
+                "label_count": 6,
+                "queries": 48
+              },
+              {
+                "label_count": 7,
+                "queries": 31
+              },
+              {
+                "label_count": 8,
+                "queries": 31
+              },
+              {
+                "label_count": 9,
+                "queries": 16
+              },
+              {
+                "label_count": 10,
+                "queries": 3
+              },
+              {
+                "label_count": 11,
+                "queries": 6
+              },
+              {
+                "label_count": 12,
+                "queries": 7
+              },
+              {
+                "label_count": 13,
+                "queries": 3
+              },
+              {
+                "label_count": 14,
+                "queries": 5
+              },
+              {
+                "label_count": 15,
+                "queries": 4
+              },
+              {
+                "label_count": 16,
+                "queries": 1
+              },
+              {
+                "label_count": 17,
+                "queries": 3
+              },
+              {
+                "label_count": 19,
+                "queries": 1
+              },
+              {
+                "label_count": 20,
+                "queries": 1
+              },
+              {
+                "label_count": 21,
+                "queries": 1
+              },
+              {
+                "label_count": 22,
+                "queries": 2
+              },
+              {
+                "label_count": 24,
+                "queries": 2
+              },
+              {
+                "label_count": 27,
+                "queries": 1
+              },
+              {
+                "label_count": 31,
+                "queries": 1
+              },
+              {
+                "label_count": 40,
+                "queries": 1
+              }
+            ],
+            "quantiles": {
+              "user_events": [
+                133.0,
+                900.0,
+                3247.0
+              ],
+              "user_items": [
+                92.0,
+                590.0,
+                1974.0
+              ],
+              "anchor_support": [
+                15.0,
+                194.0,
+                2461.0
+              ],
+              "anchor_age_seconds": [
+                9655.0,
+                19020.0,
+                21332.0
+              ],
+              "eligible_pool": [
+                10002.0,
+                112309.0,
+                236953.0
+              ]
+            },
+            "anchor_losses": [
+              {
+                "anchor_reason": "eligible",
+                "n": 591198
+              }
+            ],
+            "null_key_view_rows_excluded": 13508,
+            "exclusions_by_priority": [
+              {
+                "eligibility_reason": "anchor",
+                "n": 1642
+              },
+              {
+                "eligibility_reason": "eligible",
+                "n": 11445
+              },
+              {
+                "eligibility_reason": "outside_universe",
+                "n": 90473
+              },
+              {
+                "eligibility_reason": "prior_message",
+                "n": 6
+              },
+              {
+                "eligibility_reason": "unknown_metadata",
+                "n": 1882
+              },
+              {
+                "eligibility_reason": "wrong_microcat",
+                "n": 42877
+              },
+              {
+                "eligibility_reason": "wrong_region",
+                "n": 112259
+              }
+            ],
+            "event_metadata_sensitivity": {
+              "accepted": 11445,
+              "event_rule_drops": 16,
+              "duplicate_future_records": 7.0
+            }
+          }
+        }
+      },
+      "required_files": [
+        "shared/history.parquet",
+        "shared/exclusions.parquet",
+        "shared/user_stats.parquet",
+        "shared/item_stats.parquet",
+        "shared/raw_queries.parquet",
+        "current\\model\\history.parquet",
+        "current\\model\\catalog.parquet",
+        "current\\model\\queries.parquet",
+        "current\\model\\exclusions.parquet",
+        "current\\model\\query_features.parquet",
+        "current\\model\\pool_counts.parquet",
+        "current/private/labels.parquet",
+        "current/model/context.json",
+        "current/manifest.json",
+        "observed\\model\\history.parquet",
+        "observed\\model\\catalog.parquet",
+        "observed\\model\\queries.parquet",
+        "observed\\model\\exclusions.parquet",
+        "observed\\model\\query_features.parquet",
+        "observed\\model\\pool_counts.parquet",
+        "observed/private/labels.parquet",
+        "observed/model/context.json",
+        "observed/manifest.json"
+      ]
+    }
+  },
+  "elapsed_seconds": 1.151513499999055
+}

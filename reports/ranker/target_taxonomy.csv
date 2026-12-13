@@ -1,0 +1,3 @@
+fold,target_pairs,not_retrieved,retrieved_below_top10,retrieved_top10,e04_top10,promoted_to_top10,demoted_from_top10,missed_seen,missed_cold
+dev_early,12738,9196,1357,2185,2053,199,67,47,3335
+dev_late,13925,10235,1335,2355,2216,206,67,63,4108

@@ -1,0 +1,46 @@
+{
+  "dev_early/E05_minus_E02_history": {
+    "query_macro_delta": 0.00931971645788332,
+    "user_clusters": 6423,
+    "positive_queries": 7689,
+    "bootstrap_replicates": 500,
+    "interval95": [
+      0.007637398940281107,
+      0.011175145832359663
+    ],
+    "seed": 2027
+  },
+  "dev_early/E05_minus_E04_hybrid": {
+    "query_macro_delta": 0.010688336490708614,
+    "user_clusters": 6423,
+    "positive_queries": 7689,
+    "bootstrap_replicates": 500,
+    "interval95": [
+      0.009008301308585223,
+      0.012459322628425008
+    ],
+    "seed": 2027
+  },
+  "dev_late/E05_minus_E02_history": {
+    "query_macro_delta": 0.009873007881332595,
+    "user_clusters": 6894,
+    "positive_queries": 8441,
+    "bootstrap_replicates": 500,
+    "interval95": [
+      0.008120431661218341,
+      0.011634398634341092
+    ],
+    "seed": 2027
+  },
+  "dev_late/E05_minus_E04_hybrid": {
+    "query_macro_delta": 0.01094498226679868,
+    "user_clusters": 6894,
+    "positive_queries": 8441,
+    "bootstrap_replicates": 500,
+    "interval95": [
+      0.009181771155975136,
+      0.01265447206450478
+    ],
+    "seed": 2027
+  }
+}

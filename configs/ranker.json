@@ -1,0 +1,21 @@
+{
+  "schema_version": "message-ranker-v1",
+  "seed": 2027,
+  "training_offsets_days": [7, 5],
+  "validation_offset_days": 5,
+  "refit_all_training": true,
+  "memory": "1800MB",
+  "threads": 2,
+  "catboost_threads": 6,
+  "iterations": 500,
+  "depth": 7,
+  "learning_rate": 0.08,
+  "loss_function": "YetiRank",
+  "eval_metric": "NDCG:top=10",
+  "early_stopping_rounds": 60,
+  "prefer_gpu": true,
+  "gpu_memory_fraction": 0.55,
+  "score_threads": 4,
+  "optional_classifier": false,
+  "notes": "E05 first. No development labels in fitting or early stopping; fixed E04 retrieval."
+}

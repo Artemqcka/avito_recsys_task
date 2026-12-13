@@ -1,0 +1,44 @@
+{
+  "cuda": true,
+  "torch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "results": [
+    {
+      "encoder": "pooling",
+      "batch_size": 256,
+      "steps": 20,
+      "seconds": 0.30599789999905624,
+      "queries_per_second": 16732.14097226089,
+      "loss_first": 4.121650218963623,
+      "loss_last": 1.905655860900879,
+      "reload_max_error": 0.0,
+      "gpu_allocated_peak_bytes": 121381376,
+      "gpu_reserved_peak_bytes": 140509184
+    },
+    {
+      "encoder": "causal",
+      "batch_size": 256,
+      "steps": 20,
+      "seconds": 0.40915850000237697,
+      "queries_per_second": 12513.48804917961,
+      "loss_first": 4.139883518218994,
+      "loss_last": 1.3855476379394531,
+      "reload_max_error": 0.0,
+      "gpu_allocated_peak_bytes": 211653120,
+      "gpu_reserved_peak_bytes": 260046848
+    },
+    {
+      "encoder": "bidirectional",
+      "batch_size": 256,
+      "steps": 20,
+      "seconds": 0.4584757999982685,
+      "queries_per_second": 11167.43784518035,
+      "loss_first": 5.022030830383301,
+      "loss_last": 2.1841177940368652,
+      "reload_max_error": 0.0,
+      "gpu_allocated_peak_bytes": 220616704,
+      "gpu_reserved_peak_bytes": 276824064
+    }
+  ],
+  "process_ram_bytes": 2286108672
+}

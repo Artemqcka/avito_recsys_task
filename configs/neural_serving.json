@@ -1,0 +1,7 @@
+{
+  "ann_ef_search": 1024,
+  "index_cache_budget_bytes": 1073741824,
+  "exact_threshold": 2048,
+  "max_refill": 4096,
+  "reason": "One bounded operating-point adjustment after efSearch=128 lost too many exact neighbors on a label-independent sample."
+}

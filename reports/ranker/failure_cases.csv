@@ -1,0 +1,41 @@
+fold,kind,request_id,user_id,label_count,model_ndcg,e04_ndcg,delta,prior_personal,target_support,target_source
+dev_early,largest losses,v1_-259201000000_1563420135_1644658512_-1717773058,1563420135,1,0.3562071871080222,1.0,-0.6437928128919779,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_-149675541_-289134221_-1717773058,-149675541,1,0.38685280723454163,1.0,-0.6131471927654584,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_-1077373841_-1127199737_-1717773058,-1077373841,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_-787885458_1802861391_-1717773058,-787885458,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_1354833215_-921279282_-1717773058,1354833215,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_-888466720_-921279282_641716365,-888466720,2,0.19342640361727081,0.6131471927654584,-0.41972078914818756,any previously seen target,any globally cold target,personal + directional target evidence
+dev_early,largest losses,v1_-259201000000_587686625_-289134221_-1352402576,587686625,1,0.0,0.38685280723454163,-0.38685280723454163,all targets unseen,all targets >5 viewers,popularity only target evidence
+dev_early,largest losses,v1_-259201000000_-1560525355_1802861391_-2110667222,-1560525355,4,0.24630238874073,0.6207412960974641,-0.37443890735673413,all targets unseen,any globally cold target,directional target evidence
+dev_early,largest losses,v1_-259201000000_-1000083488_1801893171_1926189436,-1000083488,1,0.6309297535714575,1.0,-0.36907024642854247,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest losses,v1_-259201000000_-1114681460_1781397022_1976454789,-1114681460,1,0.6309297535714575,1.0,-0.36907024642854247,all targets unseen,all targets >5 viewers,popularity only target evidence
+dev_early,largest gains,v1_-259201000000_-1077741661_-289134221_-513877391,-1077741661,1,1.0,0.3562071871080222,0.6437928128919779,all targets unseen,all targets >5 viewers,popularity only target evidence
+dev_early,largest gains,v1_-259201000000_-1725780252_1802861391_-1105258086,-1725780252,1,1.0,0.3562071871080222,0.6437928128919779,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-1948999666_1802861391_-1113627263,-1948999666,1,0.6309297535714575,0.0,0.6309297535714575,all targets unseen,all targets >5 viewers,directional target evidence
+dev_early,largest gains,v1_-259201000000_-2035243818_1644658512_-1717773058,-2035243818,1,0.6309297535714575,0.0,0.6309297535714575,all targets unseen,all targets >5 viewers,directional target evidence
+dev_early,largest gains,v1_-259201000000_1344604277_-620683081_-1717773058,1344604277,1,0.6309297535714575,0.0,0.6309297535714575,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-1988812187_1802861391_-494331654,-1988812187,1,1.0,0.38685280723454163,0.6131471927654584,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-1685541203_-289134221_-1717773058,-1685541203,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-1801575186_1644658512_-855392325,-1801575186,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-2135402982_1802861391_1919329018,-2135402982,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,any target <=5 viewers,personal target evidence
+dev_early,largest gains,v1_-259201000000_-79106683_1802861391_-1336793760,-79106683,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest losses,v1_-172801000000_-1390026376_1802861391_-1658913445,-1390026376,1,0.43067655807339306,1.0,-0.5693234419266069,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_late,largest losses,v1_-172801000000_1580973070_-1390038432_1976454789,1580973070,1,0.43067655807339306,1.0,-0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest losses,v1_-172801000000_2122803216_-289134221_-513877391,2122803216,1,0.43067655807339306,1.0,-0.5693234419266069,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_late,largest losses,v1_-172801000000_684462400_-758499181_-1717773058,684462400,1,0.43067655807339306,1.0,-0.5693234419266069,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_late,largest losses,v1_-172801000000_-62561434_-1127199737_-1717773058,-62561434,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal + directional target evidence
+dev_late,largest losses,v1_-172801000000_622550330_925680763_-1113627263,622550330,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest losses,v1_-172801000000_790223622_-921279282_-1113627263,790223622,1,0.5,1.0,-0.5,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest losses,v1_-172801000000_-1292630578_1802861391_118304843,-1292630578,2,0.0,0.42177340954886444,-0.42177340954886444,any previously seen target,any target <=5 viewers,personal + directional target evidence
+dev_late,largest losses,v1_-172801000000_-113809271_1371989961_1543012998,-113809271,1,0.0,0.38685280723454163,-0.38685280723454163,all targets unseen,all targets >5 viewers,popularity only target evidence
+dev_late,largest losses,v1_-172801000000_-321492882_1802861391_1976454789,-321492882,1,0.0,0.38685280723454163,-0.38685280723454163,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_-264551948_1802861391_641716365,-264551948,1,1.0,0.0,1.0,all targets unseen,all targets >5 viewers,directional target evidence
+dev_late,largest gains,v1_-172801000000_635764138_1802861391_-2110667222,635764138,1,1.0,0.0,1.0,all targets unseen,all targets >5 viewers,directional target evidence
+dev_late,largest gains,v1_-172801000000_-749733194_1802861391_118304843,-749733194,1,1.0,0.3562071871080222,0.6437928128919779,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_-1527264798_-965338771_-1717773058,-1527264798,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_-1903166472_1801893171_-1717773058,-1903166472,1,1.0,0.43067655807339306,0.5693234419266069,all targets unseen,all targets >5 viewers,directional target evidence
+dev_late,largest gains,v1_-172801000000_-419224847_1644658512_-1113627263,-419224847,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,any target <=5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_-723543375_-1127199737_-2110667222,-723543375,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_-835558761_-965338771_-1717773058,-835558761,1,1.0,0.43067655807339306,0.5693234419266069,any previously seen target,all targets >5 viewers,personal target evidence
+dev_late,largest gains,v1_-172801000000_1645727630_1802861391_-2110667222,1645727630,1,1.0,0.43067655807339306,0.5693234419266069,all targets unseen,all targets >5 viewers,directional target evidence
+dev_late,largest gains,v1_-172801000000_-984712429_-758499181_-1717773058,-984712429,2,1.0,0.4911492931622974,0.5088507068377026,any previously seen target,all targets >5 viewers,personal target evidence

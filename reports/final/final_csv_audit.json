@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "files": [
+    {
+      "file": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer.csv",
+      "rows": 31038,
+      "bytes": 4153225,
+      "sha256": "cb60bfbcf187ca0e794eb3eaada0c82c4896a9f53a9ac712ca61fe512a9ea58e",
+      "strict_eligibility": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\audit_csv.parquet",
+        "sha256": "334c7562f8c7dfb09c0cb859651731a1f803086d052c4ef64a7bf1cd1f5c9feb",
+        "missing_requests": 0,
+        "limit": 10
+      },
+      "undersized_lists": 1,
+      "avoidable_shortfalls": 0,
+      "unique_requests": true,
+      "valid_header_utf8": true
+    },
+    {
+      "file": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\answer_extra.csv",
+      "rows": 539098,
+      "bytes": 72127097,
+      "sha256": "4e8ed8e3d2e8a39bd756c2cca5adbc2d3400fb29b84baa3ebbec5a6859c9598d",
+      "strict_eligibility": {
+        "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\final_official\\audit_csv_extra.parquet",
+        "sha256": "f8385f61c97f2a9a3dc08d1ac01c298afcc17cbc446c5229f6ce76a5acb46928",
+        "missing_requests": 0,
+        "limit": 10
+      },
+      "undersized_lists": 13,
+      "avoidable_shortfalls": 0,
+      "unique_requests": true,
+      "valid_header_utf8": true
+    }
+  ],
+  "seconds": 16.599388299997372,
+  "external_publication": false
+}

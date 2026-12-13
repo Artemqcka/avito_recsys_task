@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-recsys-task"
+version = "0.1.0"
+description = "Reusable temporal validation for Avito item-to-item recommendations"
+requires-python = ">=3.13"
+dependencies = ["duckdb==2.0.1", "pandas==2.2.3", "pyarrow==24.0.0", "psutil==7.2.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

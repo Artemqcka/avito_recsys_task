@@ -1,0 +1,10 @@
+{
+  "robust_improvement_vs_E02_and_E04": true,
+  "preferred_model": "E05_CatBoostRanker",
+  "development_labels_used_for_training_or_early_stopping": false,
+  "segment_definitions": "Target-based dimensions use future labels for post-hoc diagnostics only; positive query groups may mix target types.",
+  "bootstrap_dependence": "User clusters within each fold; folds and historical windows overlap, so fold results are not independent.",
+  "importance_caution": "PredictionValuesChange is descriptive, correlated features are not causal effects.",
+  "fixed_blend_evaluated": true,
+  "fixed_blend_replaces_E05": false
+}

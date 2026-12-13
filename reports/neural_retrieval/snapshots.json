@@ -1,0 +1,698 @@
+[
+  {
+    "name": "neural_d14",
+    "cutoff_us": -1209601000000,
+    "label_end_us": -1123201000000,
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\a5bb75a6721b2564\\neural_d14\\current\\model\\context.json",
+    "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\a5bb75a6721b2564\\neural_d14\\current\\private\\labels.parquet",
+    "validation": false,
+    "statistics": {
+      "queries": 364839,
+      "users": 159527,
+      "positive_queries": 4081,
+      "target_query_pairs": 5968.0,
+      "pools_below10": 6,
+      "min_eligible_pool": 3,
+      "location_mismatch": 977,
+      "distinct_targets": 5810,
+      "label_count_distribution": [
+        {
+          "label_count": 0,
+          "queries": 360758
+        },
+        {
+          "label_count": 1,
+          "queries": 3135
+        },
+        {
+          "label_count": 2,
+          "queries": 560
+        },
+        {
+          "label_count": 3,
+          "queries": 188
+        },
+        {
+          "label_count": 4,
+          "queries": 84
+        },
+        {
+          "label_count": 5,
+          "queries": 43
+        },
+        {
+          "label_count": 6,
+          "queries": 22
+        },
+        {
+          "label_count": 7,
+          "queries": 15
+        },
+        {
+          "label_count": 8,
+          "queries": 8
+        },
+        {
+          "label_count": 9,
+          "queries": 9
+        },
+        {
+          "label_count": 10,
+          "queries": 6
+        },
+        {
+          "label_count": 11,
+          "queries": 6
+        },
+        {
+          "label_count": 12,
+          "queries": 2
+        },
+        {
+          "label_count": 17,
+          "queries": 1
+        },
+        {
+          "label_count": 21,
+          "queries": 1
+        },
+        {
+          "label_count": 28,
+          "queries": 1
+        }
+      ],
+      "quantiles": {
+        "user_events": [
+          83.0,
+          553.0,
+          1932.0
+        ],
+        "user_items": [
+          59.0,
+          371.0,
+          1216.0
+        ],
+        "anchor_support": [
+          12.0,
+          164.0,
+          1170.0
+        ],
+        "anchor_age_seconds": [
+          9686.0,
+          19017.0,
+          21322.0
+        ],
+        "eligible_pool": [
+          19013.0,
+          168593.0,
+          686969.0
+        ]
+      },
+      "anchor_losses": [
+        {
+          "anchor_reason": "eligible",
+          "n": 364839
+        },
+        {
+          "anchor_reason": "metadata_mismatch",
+          "n": 2691
+        },
+        {
+          "anchor_reason": "outside_universe",
+          "n": 150318
+        },
+        {
+          "anchor_reason": "unknown_metadata",
+          "n": 8
+        }
+      ],
+      "null_key_view_rows_excluded": 6967,
+      "exclusions_by_priority": [
+        {
+          "eligibility_reason": "anchor",
+          "n": 1040
+        },
+        {
+          "eligibility_reason": "eligible",
+          "n": 5968
+        },
+        {
+          "eligibility_reason": "outside_universe",
+          "n": 52443
+        },
+        {
+          "eligibility_reason": "prior_message",
+          "n": 1
+        },
+        {
+          "eligibility_reason": "unknown_metadata",
+          "n": 559
+        },
+        {
+          "eligibility_reason": "wrong_microcat",
+          "n": 23500
+        },
+        {
+          "eligibility_reason": "wrong_region",
+          "n": 52879
+        }
+      ],
+      "event_metadata_sensitivity": {
+        "accepted": 5968,
+        "event_rule_drops": 15,
+        "duplicate_future_records": 0.0
+      }
+    }
+  },
+  {
+    "name": "neural_d12",
+    "cutoff_us": -1036801000000,
+    "label_end_us": -950401000000,
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\d864f78e495cae85\\neural_d12\\current\\model\\context.json",
+    "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\d864f78e495cae85\\neural_d12\\current\\private\\labels.parquet",
+    "validation": false,
+    "statistics": {
+      "queries": 377545,
+      "users": 161921,
+      "positive_queries": 4370,
+      "target_query_pairs": 6346.0,
+      "pools_below10": 2,
+      "min_eligible_pool": 3,
+      "location_mismatch": 853,
+      "distinct_targets": 6198,
+      "label_count_distribution": [
+        {
+          "label_count": 0,
+          "queries": 373175
+        },
+        {
+          "label_count": 1,
+          "queries": 3386
+        },
+        {
+          "label_count": 2,
+          "queries": 568
+        },
+        {
+          "label_count": 3,
+          "queries": 196
+        },
+        {
+          "label_count": 4,
+          "queries": 97
+        },
+        {
+          "label_count": 5,
+          "queries": 46
+        },
+        {
+          "label_count": 6,
+          "queries": 30
+        },
+        {
+          "label_count": 7,
+          "queries": 12
+        },
+        {
+          "label_count": 8,
+          "queries": 12
+        },
+        {
+          "label_count": 9,
+          "queries": 9
+        },
+        {
+          "label_count": 10,
+          "queries": 3
+        },
+        {
+          "label_count": 11,
+          "queries": 4
+        },
+        {
+          "label_count": 12,
+          "queries": 1
+        },
+        {
+          "label_count": 13,
+          "queries": 3
+        },
+        {
+          "label_count": 15,
+          "queries": 1
+        },
+        {
+          "label_count": 17,
+          "queries": 1
+        },
+        {
+          "label_count": 20,
+          "queries": 1
+        }
+      ],
+      "quantiles": {
+        "user_events": [
+          94.0,
+          624.0,
+          2258.0
+        ],
+        "user_items": [
+          66.0,
+          416.0,
+          1400.0
+        ],
+        "anchor_support": [
+          12.0,
+          153.0,
+          1254.0
+        ],
+        "anchor_age_seconds": [
+          9777.0,
+          19098.0,
+          21336.559999999998
+        ],
+        "eligible_pool": [
+          18345.0,
+          167459.0,
+          686966.0
+        ]
+      },
+      "anchor_losses": [
+        {
+          "anchor_reason": "eligible",
+          "n": 377545
+        },
+        {
+          "anchor_reason": "metadata_mismatch",
+          "n": 2488
+        },
+        {
+          "anchor_reason": "outside_universe",
+          "n": 133377
+        },
+        {
+          "anchor_reason": "unknown_metadata",
+          "n": 2
+        }
+      ],
+      "null_key_view_rows_excluded": 7202,
+      "exclusions_by_priority": [
+        {
+          "eligibility_reason": "anchor",
+          "n": 1056
+        },
+        {
+          "eligibility_reason": "eligible",
+          "n": 6346
+        },
+        {
+          "eligibility_reason": "outside_universe",
+          "n": 52601
+        },
+        {
+          "eligibility_reason": "prior_message",
+          "n": 2
+        },
+        {
+          "eligibility_reason": "unknown_metadata",
+          "n": 552
+        },
+        {
+          "eligibility_reason": "wrong_microcat",
+          "n": 23814
+        },
+        {
+          "eligibility_reason": "wrong_region",
+          "n": 56557
+        }
+      ],
+      "event_metadata_sensitivity": {
+        "accepted": 6346,
+        "event_rule_drops": 24,
+        "duplicate_future_records": 1.0
+      }
+    }
+  },
+  {
+    "name": "neural_d10",
+    "cutoff_us": -864001000000,
+    "label_end_us": -777601000000,
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\5c1405b2e651efbe\\neural_d10\\current\\model\\context.json",
+    "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\5c1405b2e651efbe\\neural_d10\\current\\private\\labels.parquet",
+    "validation": false,
+    "statistics": {
+      "queries": 414283,
+      "users": 168491,
+      "positive_queries": 4938,
+      "target_query_pairs": 7305.0,
+      "pools_below10": 2,
+      "min_eligible_pool": 3,
+      "location_mismatch": 903,
+      "distinct_targets": 7101,
+      "label_count_distribution": [
+        {
+          "label_count": 0,
+          "queries": 409345
+        },
+        {
+          "label_count": 1,
+          "queries": 3768
+        },
+        {
+          "label_count": 2,
+          "queries": 673
+        },
+        {
+          "label_count": 3,
+          "queries": 242
+        },
+        {
+          "label_count": 4,
+          "queries": 109
+        },
+        {
+          "label_count": 5,
+          "queries": 58
+        },
+        {
+          "label_count": 6,
+          "queries": 32
+        },
+        {
+          "label_count": 7,
+          "queries": 17
+        },
+        {
+          "label_count": 8,
+          "queries": 11
+        },
+        {
+          "label_count": 9,
+          "queries": 9
+        },
+        {
+          "label_count": 10,
+          "queries": 4
+        },
+        {
+          "label_count": 11,
+          "queries": 6
+        },
+        {
+          "label_count": 12,
+          "queries": 2
+        },
+        {
+          "label_count": 15,
+          "queries": 2
+        },
+        {
+          "label_count": 18,
+          "queries": 2
+        },
+        {
+          "label_count": 20,
+          "queries": 1
+        },
+        {
+          "label_count": 21,
+          "queries": 1
+        },
+        {
+          "label_count": 22,
+          "queries": 1
+        }
+      ],
+      "quantiles": {
+        "user_events": [
+          102.0,
+          685.0,
+          2460.0
+        ],
+        "user_items": [
+          72.0,
+          456.0,
+          1518.0
+        ],
+        "anchor_support": [
+          13.0,
+          160.0,
+          1319.0
+        ],
+        "anchor_age_seconds": [
+          9781.0,
+          19107.0,
+          21340.0
+        ],
+        "eligible_pool": [
+          18345.0,
+          167459.0,
+          686969.0
+        ]
+      },
+      "anchor_losses": [
+        {
+          "anchor_reason": "eligible",
+          "n": 414283
+        },
+        {
+          "anchor_reason": "metadata_mismatch",
+          "n": 2646
+        },
+        {
+          "anchor_reason": "outside_universe",
+          "n": 119781
+        },
+        {
+          "anchor_reason": "unknown_metadata",
+          "n": 4
+        }
+      ],
+      "null_key_view_rows_excluded": 8267,
+      "exclusions_by_priority": [
+        {
+          "eligibility_reason": "anchor",
+          "n": 1095
+        },
+        {
+          "eligibility_reason": "eligible",
+          "n": 7305
+        },
+        {
+          "eligibility_reason": "outside_universe",
+          "n": 52941
+        },
+        {
+          "eligibility_reason": "prior_message",
+          "n": 2
+        },
+        {
+          "eligibility_reason": "unknown_metadata",
+          "n": 783
+        },
+        {
+          "eligibility_reason": "wrong_microcat",
+          "n": 28860
+        },
+        {
+          "eligibility_reason": "wrong_region",
+          "n": 69192
+        }
+      ],
+      "event_metadata_sensitivity": {
+        "accepted": 7305,
+        "event_rule_drops": 35,
+        "duplicate_future_records": 0.0
+      }
+    }
+  },
+  {
+    "name": "neural_d9",
+    "cutoff_us": -777601000000,
+    "label_end_us": -691201000000,
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\30db81016068cf83\\neural_d9\\current\\model\\context.json",
+    "labels": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_snapshots\\30db81016068cf83\\neural_d9\\current\\private\\labels.parquet",
+    "validation": true,
+    "statistics": {
+      "queries": 456998,
+      "users": 181706,
+      "positive_queries": 5119,
+      "target_query_pairs": 7628.0,
+      "pools_below10": 3,
+      "min_eligible_pool": 3,
+      "location_mismatch": 950,
+      "distinct_targets": 7378,
+      "label_count_distribution": [
+        {
+          "label_count": 0,
+          "queries": 451879
+        },
+        {
+          "label_count": 1,
+          "queries": 3938
+        },
+        {
+          "label_count": 2,
+          "queries": 680
+        },
+        {
+          "label_count": 3,
+          "queries": 259
+        },
+        {
+          "label_count": 4,
+          "queries": 103
+        },
+        {
+          "label_count": 5,
+          "queries": 47
+        },
+        {
+          "label_count": 6,
+          "queries": 23
+        },
+        {
+          "label_count": 7,
+          "queries": 18
+        },
+        {
+          "label_count": 8,
+          "queries": 12
+        },
+        {
+          "label_count": 9,
+          "queries": 8
+        },
+        {
+          "label_count": 10,
+          "queries": 10
+        },
+        {
+          "label_count": 11,
+          "queries": 3
+        },
+        {
+          "label_count": 12,
+          "queries": 2
+        },
+        {
+          "label_count": 13,
+          "queries": 4
+        },
+        {
+          "label_count": 14,
+          "queries": 2
+        },
+        {
+          "label_count": 15,
+          "queries": 2
+        },
+        {
+          "label_count": 18,
+          "queries": 1
+        },
+        {
+          "label_count": 19,
+          "queries": 2
+        },
+        {
+          "label_count": 22,
+          "queries": 2
+        },
+        {
+          "label_count": 25,
+          "queries": 1
+        },
+        {
+          "label_count": 27,
+          "queries": 1
+        },
+        {
+          "label_count": 55,
+          "queries": 1
+        }
+      ],
+      "quantiles": {
+        "user_events": [
+          104.0,
+          704.0,
+          2536.0
+        ],
+        "user_items": [
+          74.0,
+          468.0,
+          1605.0
+        ],
+        "anchor_support": [
+          13.0,
+          171.0,
+          1556.0299999999697
+        ],
+        "anchor_age_seconds": [
+          9689.0,
+          19008.0,
+          21333.0
+        ],
+        "eligible_pool": [
+          17947.0,
+          167459.0,
+          686969.0
+        ]
+      },
+      "anchor_losses": [
+        {
+          "anchor_reason": "eligible",
+          "n": 456998
+        },
+        {
+          "anchor_reason": "metadata_mismatch",
+          "n": 3021
+        },
+        {
+          "anchor_reason": "outside_universe",
+          "n": 118391
+        },
+        {
+          "anchor_reason": "unknown_metadata",
+          "n": 1
+        }
+      ],
+      "null_key_view_rows_excluded": 9023,
+      "exclusions_by_priority": [
+        {
+          "eligibility_reason": "anchor",
+          "n": 1217
+        },
+        {
+          "eligibility_reason": "eligible",
+          "n": 7628
+        },
+        {
+          "eligibility_reason": "outside_universe",
+          "n": 52933
+        },
+        {
+          "eligibility_reason": "prior_message",
+          "n": 2
+        },
+        {
+          "eligibility_reason": "unknown_metadata",
+          "n": 739
+        },
+        {
+          "eligibility_reason": "wrong_microcat",
+          "n": 32829
+        },
+        {
+          "eligibility_reason": "wrong_region",
+          "n": 75789
+        }
+      ],
+      "event_metadata_sensitivity": {
+        "accepted": 7628,
+        "event_rule_drops": 38,
+        "duplicate_future_records": 11.0
+      }
+    }
+  }
+]

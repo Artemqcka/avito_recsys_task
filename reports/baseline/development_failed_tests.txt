@@ -1,0 +1,302 @@
+test_directional_support_independent_users_ties_and_future (test_baseline.BaselineTests.test_directional_support_independent_users_ties_and_future) ... baseline/history
+baseline/exclusions
+baseline/user_stats
+baseline/item_stats
+baseline/raw_queries
+baseline/current/features
+baseline/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+directional_anchors
+directional_targets
+directional_bucket_0
+directional_bucket_1
+ok
+test_duplicate_events_and_weight_formula (test_baseline.BaselineTests.test_duplicate_events_and_weight_formula) ... baseline/history
+baseline/exclusions
+baseline/user_stats
+baseline/item_stats
+baseline/raw_queries
+baseline/current/features
+baseline/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+ok
+test_fusion_fallback_top10_subset_deterministic (test_baseline.BaselineTests.test_fusion_fallback_top10_subset_deterministic) ... baseline/history
+baseline/exclusions
+baseline/user_stats
+baseline/item_stats
+baseline/raw_queries
+baseline/current/features
+baseline/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+popularity_bucket_0
+reference_bucket_0
+personal_bucket_0
+popularity_bucket_1
+reference_bucket_1
+personal_bucket_1
+directional_anchors
+directional_targets
+directional_bucket_0
+directional_bucket_1
+directional_native_0
+directional_native_1
+E04_hybrid/compose_0
+E04_hybrid/compose_1
+E04_hybrid/compose_0
+E04_hybrid/compose_1
+FAIL
+test_future_mutation_leaves_pre_cutoff_source_features (test_baseline.BaselineTests.test_future_mutation_leaves_pre_cutoff_source_features) ... baseline/history
+baseline/exclusions
+baseline/user_stats
+baseline/item_stats
+baseline/raw_queries
+baseline/current/features
+baseline/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+mutated/history
+mutated/exclusions
+mutated/user_stats
+mutated/item_stats
+mutated/raw_queries
+mutated/current/features
+mutated/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+ok
+test_history_after_anchor_and_shared_eligibility (test_baseline.BaselineTests.test_history_after_anchor_and_shared_eligibility) ... baseline/history
+baseline/exclusions
+baseline/user_stats
+baseline/item_stats
+baseline/raw_queries
+baseline/current/features
+baseline/current/private_labels
+partition_pre_cutoff_events
+ui_bucket_0
+ui_bucket_1
+item_support
+pool_target
+pool_reference
+popularity_bucket_0
+reference_bucket_0
+personal_bucket_0
+popularity_bucket_1
+reference_bucket_1
+personal_bucket_1
+ok
+test_boundaries_labels_and_queries (test_validation.Fixture.test_boundaries_labels_and_queries) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/observed_catalog_bucketed
+fixture/current/features
+fixture/current/private_labels
+fixture/observed/features
+fixture/observed/private_labels
+ok
+test_candidate_set_bounds_final (test_validation.Fixture.test_candidate_set_bounds_final) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_context_has_no_labels_and_holdout_guard (test_validation.Fixture.test_context_has_no_labels_and_holdout_guard) ... holdout/history
+holdout/exclusions
+holdout/user_stats
+holdout/item_stats
+holdout/raw_queries
+holdout/observed_catalog_bucketed
+holdout/current/features
+holdout/current/private_labels
+holdout/observed/features
+holdout/observed/private_labels
+ok
+test_determinism_and_fold_cache_isolation (test_validation.Fixture.test_determinism_and_fold_cache_isolation) ... first/history
+first/exclusions
+first/user_stats
+first/item_stats
+first/raw_queries
+first/current/features
+first/current/private_labels
+second/history
+second/exclusions
+second/user_stats
+second/item_stats
+second/raw_queries
+second/current/features
+second/current/private_labels
+ok
+test_evaluator_matches_independent_reference (test_validation.Fixture.test_evaluator_matches_independent_reference) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_future_changes_do_not_change_model_inputs (test_validation.Fixture.test_future_changes_do_not_change_model_inputs) ... before/history
+before/exclusions
+before/user_stats
+before/item_stats
+before/raw_queries
+before/observed_catalog_bucketed
+before/current/features
+before/current/private_labels
+before/observed/features
+before/observed/private_labels
+after/history
+after/exclusions
+after/user_stats
+after/item_stats
+after/raw_queries
+after/observed_catalog_bucketed
+after/current/features
+after/current/private_labels
+after/observed/features
+after/observed/private_labels
+ok
+test_malformed_scores_markers_and_score_order (test_validation.Fixture.test_malformed_scores_markers_and_score_order) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_no_positive_labels (test_validation.Fixture.test_no_positive_labels) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_observed_latest_null_metadata (test_validation.Fixture.test_observed_latest_null_metadata) ... ok
+test_prediction_duplicates_extra_invalid_and_ranks (test_validation.Fixture.test_prediction_duplicates_extra_invalid_and_ranks) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_prediction_missing_strict_and_diagnostic (test_validation.Fixture.test_prediction_missing_strict_and_diagnostic) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_recall100_is_independent_of_final_top10 (test_validation.Fixture.test_recall100_is_independent_of_final_top10) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_same_directory_cache_does_not_cross_cutoffs (test_validation.Fixture.test_same_directory_cache_does_not_cross_cutoffs) ... same/history
+same/exclusions
+same/user_stats
+same/item_stats
+same/raw_queries
+same/current/features
+same/current/private_labels
+same/history
+same/exclusions
+same/user_stats
+same/item_stats
+same/raw_queries
+same/current/features
+same/current/private_labels
+ok
+test_shared_eligibility (test_validation.Fixture.test_shared_eligibility) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/observed_catalog_bucketed
+fixture/current/features
+fixture/current/private_labels
+fixture/observed/features
+fixture/observed/private_labels
+ok
+test_smoke_batching_and_completed_run_guard (test_validation.Fixture.test_smoke_batching_and_completed_run_guard) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+dummy batch 1/16
+dummy batch 2/16
+dummy batch 3/16
+dummy batch 4/16
+dummy batch 5/16
+dummy batch 6/16
+dummy batch 7/16
+dummy batch 8/16
+dummy batch 9/16
+dummy batch 10/16
+dummy batch 11/16
+dummy batch 12/16
+dummy batch 13/16
+dummy batch 14/16
+dummy batch 15/16
+dummy batch 16/16
+ok
+test_sources_deduplicate_union (test_validation.Fixture.test_sources_deduplicate_union) ... fixture/history
+fixture/exclusions
+fixture/user_stats
+fixture/item_stats
+fixture/raw_queries
+fixture/current/features
+fixture/current/private_labels
+ok
+test_known_ndcg_perfect_no_hits_and_recall (test_validation.ReferenceMetrics.test_known_ndcg_perfect_no_hits_and_recall) ... ok
+test_oracle_upper_bound_for_every_permutation (test_validation.ReferenceMetrics.test_oracle_upper_bound_for_every_permutation) ... ok
+test_public_build_holdout_guard (test_validation.ReferenceMetrics.test_public_build_holdout_guard) ... ok
+
+======================================================================
+FAIL: test_fusion_fallback_top10_subset_deterministic (test_baseline.BaselineTests.test_fusion_fallback_top10_subset_deterministic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Artem\avito_recsys\avito_recsys_task\tests\test_baseline.py", line 73, in test_fusion_fallback_top10_subset_deterministic
+    with self.ctx.open(memory='512MB',threads=1) as con:
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Artem\avito_recsys\avito_recsys_task\tests\test_baseline.py", line 76, in test_fusion_fallback_top10_subset_deterministic
+    self.assertEqual(con.execute('SELECT count(*) FROM f ANTI JOIN c USING(request_id,item_id)').fetchall()[0][0],0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+----------------------------------------------------------------------
+Ran 24 tests in 13.737s
+
+FAILED (failures=1)

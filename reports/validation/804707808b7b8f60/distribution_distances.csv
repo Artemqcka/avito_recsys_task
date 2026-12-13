@@ -1,0 +1,17 @@
+fold,policy,reference,column,total_variation
+dev_early,current,test_main,microcat_id,0.03805200914034611
+dev_early,current,test_main,region_id,0.023918870347586735
+dev_early,current,test_extra,microcat_id,0.02835049554470786
+dev_early,current,test_extra,region_id,0.014583791407947008
+dev_early,observed,test_main,microcat_id,0.04069711613127032
+dev_early,observed,test_main,region_id,0.021019445669417686
+dev_early,observed,test_extra,microcat_id,0.03048912235170235
+dev_early,observed,test_extra,region_id,0.01246439863728906
+dev_late,current,test_main,microcat_id,0.03914070887752243
+dev_late,current,test_main,region_id,0.021277624566492355
+dev_late,current,test_extra,microcat_id,0.027838547251008122
+dev_late,current,test_extra,region_id,0.012407760285078917
+dev_late,observed,test_main,microcat_id,0.04125106948550548
+dev_late,observed,test_main,region_id,0.01958641741386543
+dev_late,observed,test_extra,microcat_id,0.030645571150809042
+dev_late,observed,test_extra,region_id,0.010998038040022603

@@ -1,0 +1,20 @@
+{
+  "selected_neural_checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\e915e7f0850855c5\\checkpoint",
+  "selected_neural_encoder": "causal",
+  "selected_family": "A_frozen",
+  "rejected_rolling_C_reason": "Later teacher reduced development union300 coverage on both folds; retain fixed early teacher.",
+  "task06_teachers": {
+    "train_d7": "A",
+    "train_d5": "A",
+    "dev_early": "A",
+    "dev_late": "A"
+  },
+  "pool_quotas": {
+    "E04": 100,
+    "E07": 50,
+    "neural": 150
+  },
+  "candidate_budget_upper_bound": 300,
+  "not_actual_new_ranker_ndcg": true,
+  "architecture_selection_used_development_comparisons": true
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\Artem\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/build_validation.py",
+    "--skip-diagnostics"
+  ],
+  "wall_seconds": 2.866718500001298,
+  "returncode": 0,
+  "same_key": true,
+  "same_folds": true,
+  "stdout": "dev_early/build\ndev_late/build\n{\"root\": \"C:\\\\Users\\\\Artem\\\\avito_recsys\\\\avito_recsys_task\\\\data\\\\validation\\\\ebf557cadb29f373\", \"report_dir\": \"C:\\\\Users\\\\Artem\\\\avito_recsys\\\\avito_recsys_task\\\\reports\\\\validation\\\\ebf557cadb29f373\", \"seconds\": 1.151513499999055}\n",
+  "stderr": ""
+}

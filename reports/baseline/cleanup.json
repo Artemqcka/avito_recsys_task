@@ -1,0 +1,52 @@
+[
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_cache\\dev_early\\c87019630f5ebbf3\\events",
+        "bytes":  1464645588,
+        "kind":  "deduplicated-feature input staging"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_cache\\dev_late\\4a972cdd3bbd7c85\\events",
+        "bytes":  1528528408,
+        "kind":  "deduplicated-feature input staging"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_early\\E01_reference\\9afb6b8fdccf04db\\parts",
+        "bytes":  110634334,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_early\\E01_target\\f13f6e38da8108be\\parts",
+        "bytes":  110506018,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_early\\E02_history\\298de47877f054d7\\parts",
+        "bytes":  125322976,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_early\\E03_directional\\6c6e72c1958a1248\\parts",
+        "bytes":  120774923,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_late\\E01_reference\\8cd2dc6120c04c33\\parts",
+        "bytes":  122143494,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_late\\E01_target\\c787f404e5dcc8e3\\parts",
+        "bytes":  122356529,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_late\\E02_history\\175e4b712f980b26\\parts",
+        "bytes":  139254158,
+        "kind":  "parts duplicated in candidates.parquet"
+    },
+    {
+        "path":  "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\baseline_experiments\\dev_late\\E03_directional\\7357f3efd61dd0b8\\parts",
+        "bytes":  133765824,
+        "kind":  "parts duplicated in candidates.parquet"
+    }
+]

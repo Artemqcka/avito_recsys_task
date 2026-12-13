@@ -1,0 +1,21 @@
+{
+  "raw_data_hashes_unchanged": true,
+  "validation_code_hash_unchanged": true,
+  "full_experiments": 10,
+  "strict_missing_requests": 0,
+  "tests": 26,
+  "holdout_untouched": true,
+  "candidate_features": [
+    {
+      "fold": "dev_early",
+      "feature_rows": 50451005,
+      "label_free": true
+    },
+    {
+      "fold": "dev_late",
+      "feature_rows": 55759545,
+      "label_free": true
+    }
+  ],
+  "notebook_executed": true
+}

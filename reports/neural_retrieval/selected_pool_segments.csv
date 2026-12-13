@@ -1,0 +1,5 @@
+fold,segment,positive_queries,recall300,oracle300
+dev_early,all targets unseen,5520,0.187572965279487,0.19618504373569196
+dev_early,any previously seen target,2169,0.8386639193548614,0.8741057564715596
+dev_late,all targets unseen,6155,0.19105132477543588,0.19927314930439016
+dev_late,any previously seen target,2286,0.8336971158179686,0.8707379777392688

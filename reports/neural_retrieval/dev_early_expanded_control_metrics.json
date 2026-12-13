@@ -1,0 +1,40 @@
+{
+  "fold": "dev_early",
+  "metrics": [
+    {
+      "k": 100,
+      "recall_positive_macro": 0.3089422088669264,
+      "oracle_ndcg10_positive_macro": 0.32360362955148236,
+      "recall_all_zero_macro": 0.004706297586832423,
+      "queries": 504740,
+      "positive_queries": 7689,
+      "target_hits": 3542
+    },
+    {
+      "k": 200,
+      "recall_positive_macro": 0.3473247164894283,
+      "oracle_ndcg10_positive_macro": 0.3627024696881192,
+      "recall_all_zero_macro": 0.005291000802566102,
+      "queries": 504740,
+      "positive_queries": 7689,
+      "target_hits": 4007
+    },
+    {
+      "k": 300,
+      "recall_positive_macro": 0.3748334753955012,
+      "oracle_ndcg10_positive_macro": 0.39084913935175314,
+      "recall_all_zero_macro": 0.005710057836343482,
+      "queries": 504740,
+      "positive_queries": 7689,
+      "target_hits": 4357
+    }
+  ],
+  "seconds": 52.11978559999989,
+  "positive_query_pool_mean": 299.66471582780594,
+  "producer_code": "c05bce822aab2dc3a000fbdfda0f08066cb86b68200228a305c5c191a179884f",
+  "policy": "E04 top100 preserved; unchanged personal/directed RRF plus popularity extended to300; bounded refill",
+  "evaluation": "Exact all-positive query-local computation, all original queries in all-zero denominator; no full-population candidate file was materialized",
+  "no_labels_in_scores_or_order": true,
+  "per_query": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\reports\\neural_retrieval\\dev_early_expanded_control_per_query.parquet",
+  "full_population_materialization_failed_memory": true
+}

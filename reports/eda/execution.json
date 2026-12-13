@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 111.37,
+  "failed": [],
+  "peak_working_set_bytes": 2617679872,
+  "script_sha256": "0983c83e2f87d3c2eb4d2312588e3ccc66b07892565b8f348303200250d19798",
+  "supplementary_seconds": 44.95,
+  "all_invariants_passed": true,
+  "supplement_sha256": "2034b26ed7f7c11bb8b61a14bc97eb079cede1da2ebc9287eb1a3ca70ff2b587",
+  "repaired_queries": []
+}

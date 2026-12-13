@@ -1,0 +1,7 @@
+{
+  "returncode": 0,
+  "wall_seconds": 6.067415899999105,
+  "same_metrics_keys_after_staging_cleanup": true,
+  "stderr": "",
+  "bootstrap_reproducible": true
+}

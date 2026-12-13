@@ -1,0 +1,17 @@
+{
+  "dev_early": {
+    "cutoff_us": -259201000000,
+    "label_end_us": -172801000000,
+    "locked": false
+  },
+  "dev_late": {
+    "cutoff_us": -172801000000,
+    "label_end_us": -86401000000,
+    "locked": false
+  },
+  "holdout": {
+    "cutoff_us": -86401000000,
+    "label_end_us": -1000000,
+    "locked": true
+  }
+}

@@ -1,0 +1,14 @@
+/documents
+/data/
+/.vendor/
+/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+/reports/**/tmp/
+/reports/**/*_log.json
+/submissions/
+/*.zip
+*.egg-info/
+/build/
+/dist/
+

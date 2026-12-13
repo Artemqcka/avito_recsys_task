@@ -1,0 +1,93 @@
+{
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpus": 28,
+  "physical_cpus": 20,
+  "ram": {
+    "total": 16942735360,
+    "available": 5411749888,
+    "percent": 68.1,
+    "used": 11530985472,
+    "free": 5411749888
+  },
+  "disk": {
+    "total": 498935525376,
+    "used": 377323266048,
+    "free": 121612259328,
+    "percent": 75.6
+  },
+  "memory_limit": "2GB",
+  "threads": 4,
+  "versions": {
+    "duckdb": "2.0.1",
+    "numpy": "2.4.2",
+    "pandas": "2.2.3",
+    "pyarrow": "24.0.0",
+    "psutil": "7.2.2"
+  },
+  "files": [
+    {
+      "file": "catalog.parquet",
+      "bytes": 128118728,
+      "rows": 18702097,
+      "row_groups": 1472,
+      "schema": "item_id: int32\nmicrocat_id: int32\nlocation_id: int32\nregion_id: int32",
+      "uncompressed_bytes": 133322069,
+      "nulls_from_footer": {
+        "item_id": 0,
+        "microcat_id": 0,
+        "location_id": 0,
+        "region_id": 159493
+      }
+    },
+    {
+      "file": "history.parquet",
+      "bytes": 1742818267,
+      "rows": 103244454,
+      "row_groups": 16512,
+      "schema": "user_id: int32\nitem_id: int32\nevent_type: large_string\nevent_time_offset_us: int64\nmicrocat_id: int32\nlocation_id: int32\nregion_id: int32",
+      "uncompressed_bytes": 2016772653,
+      "nulls_from_footer": {
+        "user_id": 0,
+        "item_id": 0,
+        "event_type": 0,
+        "event_time_offset_us": 0,
+        "microcat_id": 0,
+        "location_id": 0,
+        "region_id": 698955
+      }
+    },
+    {
+      "file": "requests.parquet",
+      "bytes": 632141,
+      "rows": 31038,
+      "row_groups": 1,
+      "schema": "request_id: large_string\nuser_id: int32\nanchor_item_id: int32\nanchor_view_offset_us: int64",
+      "uncompressed_bytes": 1231915,
+      "nulls_from_footer": {
+        "request_id": 0,
+        "user_id": 0,
+        "anchor_item_id": 0,
+        "anchor_view_offset_us": 0
+      }
+    },
+    {
+      "file": "requests_extra.parquet",
+      "bytes": 10694144,
+      "rows": 539098,
+      "row_groups": 2,
+      "schema": "request_id: large_string\nuser_id: int32\nanchor_item_id: int32\nanchor_view_offset_us: int64",
+      "uncompressed_bytes": 20429103,
+      "nulls_from_footer": {
+        "request_id": 0,
+        "user_id": 0,
+        "anchor_item_id": 0,
+        "anchor_view_offset_us": 0
+      }
+    }
+  ],
+  "sample_rule": "DuckDB hash(user_id) % 200 = 0; deterministic with pinned DuckDB version",
+  "source_fingerprint": "file size + footer schema + row counts; not full content SHA256",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 13403 MiB"
+}

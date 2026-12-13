@@ -1,0 +1,89 @@
+{
+  "source_key": "d660a7d9f8a31c382a38869fd23eceda545e21c82d3d27a046c9fb5d85c4b94a",
+  "fold": "dev_early",
+  "requests": 32,
+  "concurrency": 1,
+  "startup_seconds": 4.8078750999993645,
+  "cold_first_encoding_ms": 723.33929999877,
+  "component_ms": {
+    "lookup_baseline_ms": {
+      "n": 32,
+      "p50": 3.3854499997687526,
+      "p95": 4.8766550007712794,
+      "p99": 6.027178000440474,
+      "mean": 3.5278468751585024
+    },
+    "encode_ms": {
+      "n": 32,
+      "p50": 4.361850000350387,
+      "p95": 5.226910001147189,
+      "p99": 5.465143001274555,
+      "mean": 4.494499999964319
+    },
+    "index_lookup_load_ms": {
+      "n": 32,
+      "p50": 2.8612000023713335,
+      "p95": 34.400054999423446,
+      "p99": 41.27941999744509,
+      "mean": 8.31604375025563
+    },
+    "search_filter_ms": {
+      "n": 32,
+      "p50": 2.17030000021623,
+      "p95": 3.542114998163015,
+      "p99": 6.721456997620413,
+      "mean": 2.151012499666649
+    },
+    "fusion_ms": {
+      "n": 32,
+      "p50": 0.10814999950525817,
+      "p95": 0.14655999948445242,
+      "p99": 0.163835999010189,
+      "mean": 0.1145468745562539
+    },
+    "candidate_similarity_ms": {
+      "n": 32,
+      "p50": 3.1478999990213197,
+      "p95": 4.321609999533393,
+      "p99": 5.704074001369011,
+      "mean": 3.266437500315078
+    },
+    "candidate_path_ms": {
+      "n": 32,
+      "p50": 16.804950000732788,
+      "p95": 50.317934998020064,
+      "p99": 55.606230998819235,
+      "mean": 21.870387499916433
+    }
+  },
+  "warm_index_hit_candidate_path_ms": {
+    "n": 4,
+    "p50": 13.147199999366421,
+    "p95": 13.473280001198873,
+    "p99": 13.518016001326032,
+    "mean": 12.997550000363844
+  },
+  "index_cache_hit_fraction": 0.125,
+  "index_cache_budget_bytes": 1073741824,
+  "index_cache_resident_bytes": 255257040,
+  "ann_recall": {
+    "100": 0.9903125,
+    "300": 0.9951041666666667
+  },
+  "ann_same_query_cpu_exact_recall300": 0.9951041666666667,
+  "ann_same_query_cpu_exact_audit_requests": 32,
+  "ef_search": 1024,
+  "baseline_E04_membership_overlap": 1.0,
+  "batch_single_query_vector_max_abs_error": 7.450580596923828e-08,
+  "batch_single_tolerance": 0.0001,
+  "process_ram_bytes": 2599276544,
+  "gpu_allocated_bytes": 2895697408,
+  "new_pool_ranker_included": false,
+  "missing_end_to_end_stages": [
+    "Task06 fitted ranker on changed distribution; its complete production feature provider"
+  ],
+  "cache_assumptions": "Cutoff-safe per-user/context prefix+UI store, graph and popularity pools preloaded offline; real neural encoding/search/filter/fusion/similarity per request. Index cache misses included; no predictions cache.",
+  "sample_policy": "Deterministic hash sample stratified by observed context pool size and prefix length; no labels",
+  "scope": "local in-memory component benchmark, not deployed service SLA",
+  "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\reports\\neural_retrieval\\benchmarks\\d660a7d9f8a31c38\\ef1024_n32"
+}

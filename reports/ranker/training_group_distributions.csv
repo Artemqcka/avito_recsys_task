@@ -1,0 +1,7 @@
+cutoff_us,statistic,median,p90,p99,maximum
+-604801000000,candidates,100.0,100.0,100.0,100
+-604801000000,retrieved_positives,1.0,2.0,4.0,10
+-604801000000,full_targets,1.0,3.0,10.0,36
+-432001000000,candidates,100.0,100.0,100.0,100
+-432001000000,retrieved_positives,1.0,2.0,4.0,10
+-432001000000,full_targets,1.0,4.0,11.0,31

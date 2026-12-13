@@ -1,0 +1,31 @@
+[
+  {
+    "key": "9515b74d12eda0dad7b8e4264f7b28e6f84334f35fb6fce996d2456b7b55c5a8",
+    "experiment": "E08_two_tower",
+    "encoder": "pooling",
+    "fold": "dev_early",
+    "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\current\\model\\context.json",
+    "cutoff_us": -259201000000,
+    "checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\9305617032fc8f3c\\checkpoint",
+    "checkpoint_content_sha256": "b5f67ff3565ffd3ec86d0cbd7b704c388883c7300d1d84bc9e38600d385f1783",
+    "checkpoint_available_after_us": -691201000000,
+    "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E08_two_tower\\dev_early\\9515b74d12eda0da\\candidates.parquet",
+    "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E08_two_tower\\dev_early\\9515b74d12eda0da",
+    "vector_root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_vectors\\c3b881252cede909",
+    "sample_mod": 512,
+    "cohort": "LABEL-INDEPENDENT hash(user_id)%512=0",
+    "queries": 974,
+    "candidate_rows": 290604,
+    "label_free": true,
+    "target_injection": false,
+    "search_corpus": "observed-as-of cutoff within fixed current catalog",
+    "vector_build_or_cache_seconds": 4.411500400001387,
+    "encoding_search_write_seconds": 3.9787819999983185,
+    "batch_queries_per_second_including_encode_filter_write": 244.79853382276576,
+    "gpu_allocated_peak_bytes": 2992835584,
+    "gpu_reserved_peak_bytes": 3212836864,
+    "process_peak_ram_bytes": 2711400448,
+    "bytes": 5304508,
+    "similarity": "cosine after float16 item-vector storage and float32 renormalization; scores rounded to 6 decimals, ties signed ID ascending"
+  }
+]

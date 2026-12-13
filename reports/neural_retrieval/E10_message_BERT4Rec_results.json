@@ -1,0 +1,348 @@
+[
+  {
+    "fold": "dev_early",
+    "experiment": "E10_message_BERT4Rec",
+    "source": {
+      "key": "8f8e4afe1c3c8e23c84197aacaf284d41d463dab70a228fe143d3df66b3ba5d3",
+      "experiment": "E10_message_BERT4Rec",
+      "encoder": "bidirectional",
+      "fold": "dev_early",
+      "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_early\\current\\model\\context.json",
+      "cutoff_us": -259201000000,
+      "checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\35d412aa61b34a1e\\checkpoint",
+      "checkpoint_content_sha256": "1cbcedaa936688b0714a0b206f12fa873f519c63e4531538fafd21c91b97784b",
+      "checkpoint_available_after_us": -691201000000,
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_early\\8f8e4afe1c3c8e23\\candidates.parquet",
+      "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_early\\8f8e4afe1c3c8e23",
+      "vector_root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_vectors\\34647afe9b55171f",
+      "sample_mod": 1,
+      "cohort": "FULL",
+      "queries": 504740,
+      "candidate_rows": 150395869,
+      "label_free": true,
+      "target_injection": false,
+      "query_feature_schema": 2,
+      "search_corpus": "observed-as-of cutoff within fixed current catalog",
+      "vector_build_or_cache_seconds": 1.3491954000019177,
+      "encoding_search_write_seconds": 238.2908267999992,
+      "batch_queries_per_second_including_encode_filter_write": 2118.1679831244,
+      "gpu_allocated_peak_bytes": 2993178112,
+      "gpu_reserved_peak_bytes": 3386900480,
+      "process_peak_ram_bytes": 3461660672,
+      "bytes": 1804413729,
+      "similarity": "cosine after float16 item-vector storage and float32 renormalization; scores rounded to 6 decimals, ties signed ID ascending"
+    },
+    "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_evaluations\\dev_early\\044f7618f8996995",
+    "metrics": [
+      {
+        "pool": "base100",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.30894220886692664,
+        "recall_all_zero_macro": 0.004706297586832427,
+        "oracle_ndcg10_positive_macro": 0.3236036295514818,
+        "oracle_ndcg10_all_zero_macro": 0.004929643593971834,
+        "hitrate_positive_macro": 0.37365066978800887,
+        "positive_queries_no_target": 4816
+      },
+      {
+        "pool": "native100",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.10817197536397229,
+        "recall_all_zero_macro": 0.0016478470471402759,
+        "oracle_ndcg10_positive_macro": 0.11527424669626418,
+        "oracle_ndcg10_all_zero_macro": 0.0017560401054950575,
+        "hitrate_positive_macro": 0.14202106905969566,
+        "positive_queries_no_target": 6597
+      },
+      {
+        "pool": "native200",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.1601461341651854,
+        "recall_all_zero_macro": 0.002439599844664799,
+        "oracle_ndcg10_positive_macro": 0.16965373799508346,
+        "oracle_ndcg10_all_zero_macro": 0.002584434741538607,
+        "hitrate_positive_macro": 0.20379763298218234,
+        "positive_queries_no_target": 6122
+      },
+      {
+        "pool": "native300",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.19699248740030345,
+        "recall_all_zero_macro": 0.0030009019210304974,
+        "oracle_ndcg10_positive_macro": 0.20803686207889216,
+        "oracle_ndcg10_all_zero_macro": 0.003169147348188378,
+        "hitrate_positive_macro": 0.247236311613994,
+        "positive_queries_no_target": 5788
+      },
+      {
+        "pool": "union200",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.34750519251809947,
+        "recall_all_zero_macro": 0.0052937500995991335,
+        "oracle_ndcg10_positive_macro": 0.36297877159735925,
+        "oracle_ndcg10_all_zero_macro": 0.005529468191171881,
+        "hitrate_positive_macro": 0.41487839771101576,
+        "positive_queries_no_target": 4499
+      },
+      {
+        "pool": "union300",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.3707003490034393,
+        "recall_all_zero_macro": 0.005647095501619536,
+        "oracle_ndcg10_positive_macro": 0.38678971720351,
+        "oracle_ndcg10_all_zero_macro": 0.005892194269480898,
+        "hitrate_positive_macro": 0.44010924697619974,
+        "positive_queries_no_target": 4305
+      },
+      {
+        "pool": "fixed100",
+        "queries": 504740,
+        "positive_queries": 7689,
+        "recall_positive_macro": 0.31657768243547485,
+        "recall_all_zero_macro": 0.004822613227099826,
+        "oracle_ndcg10_positive_macro": 0.3310783144214023,
+        "oracle_ndcg10_all_zero_macro": 0.00504350984583382,
+        "hitrate_positive_macro": 0.3813239693068019,
+        "positive_queries_no_target": 4757
+      }
+    ],
+    "incremental": {
+      "label_pairs": 12738,
+      "base_target_pairs": 3542,
+      "new_pairs_native100": 478,
+      "new_pairs_native200": 803,
+      "new_pairs_native300": 1064,
+      "distinct_new_item_ids_native100": 459,
+      "added_pairs_fixed100": 231,
+      "lost_pairs_fixed100": 197,
+      "lost_personal_target_pairs": 0,
+      "union200_pairs_lost_to_fixed100": 444
+    },
+    "source_coverage": {
+      "rows": 150395869,
+      "native_requests": 504739
+    },
+    "paired_user_bootstrap": {
+      "recall_fixed100": {
+        "delta": 0.007635473568548321,
+        "interval95": [
+          0.0036709949601210386,
+          0.011691812960688974
+        ],
+        "user_clusters": 6423,
+        "replicates": 500,
+        "seed": 2027
+      },
+      "recall_union200": {
+        "delta": 0.03856298365117304,
+        "interval95": [
+          0.03497074183171687,
+          0.04258393476473454
+        ],
+        "user_clusters": 6423,
+        "replicates": 500,
+        "seed": 2027
+      },
+      "recall_union300": {
+        "delta": 0.06175814013651289,
+        "interval95": [
+          0.05684342444555396,
+          0.06670686132645712
+        ],
+        "user_clusters": 6423,
+        "replicates": 500,
+        "seed": 2027
+      }
+    },
+    "strict_prediction_validation": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_early\\8f8e4afe1c3c8e23\\candidates.parquet",
+      "sha256": "050b675f9a3189906916c01b89992604d243ea5636c725fc58785b18d428e7ce",
+      "missing_requests": 0,
+      "limit": 300,
+      "query_complete_batches": 83,
+      "queries": 504740,
+      "validator": "unchanged validation.load_predictions in bounded batches"
+    },
+    "seconds": 290.34941929999695,
+    "notes": "Oracle is not achieved NDCG. union200/300 are deduplicated E04(100)+native(100/200), so actual size can be below budget."
+  },
+  {
+    "fold": "dev_late",
+    "experiment": "E10_message_BERT4Rec",
+    "source": {
+      "key": "81deffbfc1f8891c61c3999bc5240a3dbcf7dafb845eedcfdb8a7574c61daf10",
+      "experiment": "E10_message_BERT4Rec",
+      "encoder": "bidirectional",
+      "fold": "dev_late",
+      "context": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\validation\\ebf557cadb29f373\\dev_late\\current\\model\\context.json",
+      "cutoff_us": -172801000000,
+      "checkpoint": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_models\\35d412aa61b34a1e\\checkpoint",
+      "checkpoint_content_sha256": "1cbcedaa936688b0714a0b206f12fa873f519c63e4531538fafd21c91b97784b",
+      "checkpoint_available_after_us": -691201000000,
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_late\\81deffbfc1f8891c\\candidates.parquet",
+      "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_late\\81deffbfc1f8891c",
+      "vector_root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_vectors\\373cb92efd2975bb",
+      "sample_mod": 1,
+      "cohort": "FULL",
+      "queries": 557859,
+      "candidate_rows": 166325789,
+      "label_free": true,
+      "target_injection": false,
+      "query_feature_schema": 2,
+      "search_corpus": "observed-as-of cutoff within fixed current catalog",
+      "vector_build_or_cache_seconds": 1.493761000001541,
+      "encoding_search_write_seconds": 254.74105129999953,
+      "batch_queries_per_second_including_encode_filter_write": 2189.906170022943,
+      "gpu_allocated_peak_bytes": 2997405184,
+      "gpu_reserved_peak_bytes": 3386900480,
+      "process_peak_ram_bytes": 3461660672,
+      "bytes": 1992063109,
+      "similarity": "cosine after float16 item-vector storage and float32 renormalization; scores rounded to 6 decimals, ties signed ID ascending"
+    },
+    "output": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_evaluations\\dev_late\\cb1bca5c023d735d",
+    "metrics": [
+      {
+        "pool": "base100",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.2968793634067616,
+        "recall_all_zero_macro": 0.004492100524534828,
+        "oracle_ndcg10_positive_macro": 0.3105728446723464,
+        "oracle_ndcg10_all_zero_macro": 0.004699297460252996,
+        "hitrate_positive_macro": 0.3570666982585002,
+        "positive_queries_no_target": 5427
+      },
+      {
+        "pool": "native100",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.10752742724098543,
+        "recall_all_zero_macro": 0.0016270043386252763,
+        "oracle_ndcg10_positive_macro": 0.11434311507112085,
+        "oracle_ndcg10_all_zero_macro": 0.0017301329445528909,
+        "hitrate_positive_macro": 0.13884610828100935,
+        "positive_queries_no_target": 7269
+      },
+      {
+        "pool": "native200",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.15856197909604705,
+        "recall_all_zero_macro": 0.0023992113877336985,
+        "oracle_ndcg10_positive_macro": 0.1677516836260029,
+        "oracle_ndcg10_all_zero_macro": 0.002538261391296171,
+        "hitrate_positive_macro": 0.20045018362753228,
+        "positive_queries_no_target": 6749
+      },
+      {
+        "pool": "native300",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.19421631614827622,
+        "recall_all_zero_macro": 0.002938699428722311,
+        "oracle_ndcg10_positive_macro": 0.20477774959322037,
+        "oracle_ndcg10_all_zero_macro": 0.0030985051497177123,
+        "hitrate_positive_macro": 0.24191446511076886,
+        "positive_queries_no_target": 6399
+      },
+      {
+        "pool": "union200",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.34257329909575585,
+        "recall_all_zero_macro": 0.005183498370855853,
+        "oracle_ndcg10_positive_macro": 0.3578441528240436,
+        "oracle_ndcg10_all_zero_macro": 0.005414562629603093,
+        "hitrate_positive_macro": 0.4088378154247127,
+        "positive_queries_no_target": 4990
+      },
+      {
+        "pool": "union300",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.36398618230106,
+        "recall_all_zero_macro": 0.005507498068155659,
+        "oracle_ndcg10_positive_macro": 0.37981783106690004,
+        "oracle_ndcg10_all_zero_macro": 0.005747047752273788,
+        "hitrate_positive_macro": 0.4320578130553252,
+        "positive_queries_no_target": 4794
+      },
+      {
+        "pool": "fixed100",
+        "queries": 557859,
+        "positive_queries": 8441,
+        "recall_positive_macro": 0.3045014591840217,
+        "recall_all_zero_macro": 0.004607430940385164,
+        "oracle_ndcg10_positive_macro": 0.3184181523033456,
+        "oracle_ndcg10_all_zero_macro": 0.004818005308854997,
+        "hitrate_positive_macro": 0.36583343205781305,
+        "positive_queries_no_target": 5353
+      }
+    ],
+    "incremental": {
+      "label_pairs": 13925,
+      "base_target_pairs": 3690,
+      "new_pairs_native100": 604,
+      "new_pairs_native200": 906,
+      "new_pairs_native300": 1166,
+      "distinct_new_item_ids_native100": 576,
+      "added_pairs_fixed100": 265,
+      "lost_pairs_fixed100": 185,
+      "lost_personal_target_pairs": 0,
+      "union200_pairs_lost_to_fixed100": 524
+    },
+    "source_coverage": {
+      "rows": 166325789,
+      "native_requests": 557859
+    },
+    "paired_user_bootstrap": {
+      "recall_fixed100": {
+        "delta": 0.007622095777260086,
+        "interval95": [
+          0.003719428959527725,
+          0.011706700049383529
+        ],
+        "user_clusters": 6894,
+        "replicates": 500,
+        "seed": 2027
+      },
+      "recall_union200": {
+        "delta": 0.04569393568899441,
+        "interval95": [
+          0.04189651177943112,
+          0.0494632221131759
+        ],
+        "user_clusters": 6894,
+        "replicates": 500,
+        "seed": 2027
+      },
+      "recall_union300": {
+        "delta": 0.0671068188942984,
+        "interval95": [
+          0.06288001751407353,
+          0.07200776846041447
+        ],
+        "user_clusters": 6894,
+        "replicates": 500,
+        "seed": 2027
+      }
+    },
+    "strict_prediction_validation": {
+      "path": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_sources\\E10_message_BERT4Rec\\dev_late\\81deffbfc1f8891c\\candidates.parquet",
+      "sha256": "5dfec1eccc993ae522beccfaf9d382d585e582fc5609baa16a448c88a851eaf6",
+      "missing_requests": 0,
+      "limit": 300,
+      "query_complete_batches": 89,
+      "queries": 557859,
+      "validator": "unchanged validation.load_predictions in bounded batches"
+    },
+    "seconds": 331.36010069999975,
+    "notes": "Oracle is not achieved NDCG. union200/300 are deduplicated E04(100)+native(100/200), so actual size can be below budget."
+  }
+]

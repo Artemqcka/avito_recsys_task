@@ -1,0 +1,14 @@
+{
+  "key": "3f742c35ed7bea6f59d71123380cda07bb3ea9f3e05ab3a0b8e17ca712e8b267",
+  "root": "C:\\Users\\Artem\\avito_recsys\\avito_recsys_task\\data\\neural_catalog\\3f742c35ed7bea6f",
+  "items": 18702097,
+  "vocabulary_size": 18702100,
+  "metadata_sizes": [
+    30,
+    88,
+    3946
+  ],
+  "policy": "fixed current-catalog ID dictionary; no behavioral frequency selection; ID availability restricted per checkpoint",
+  "catalog_snapshot_bias": true,
+  "raw_ids_are_lookup_keys": true
+}

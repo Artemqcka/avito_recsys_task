@@ -1,0 +1,3 @@
+population,n,full_log_user_events,full_log_anchor_users,age_to_zero_seconds
+actual,31038,[ 152.  927. 3976.],[  15.    186.   1850.63],[ 9694.   19024.3  21337.89]
+pseudo_cut1,14678,[ 165.5  976.  4149. ],[  17.    192.3  2041.15],[38808.   80165.8  85705.46]
